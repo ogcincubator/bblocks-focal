@@ -2,7 +2,7 @@
   "title": "Validation report for ogc.focal.transferability.transferabilityStatement - FOCAL Transferability Statement",
   "bblockName": "FOCAL Transferability Statement",
   "bblockId": "ogc.focal.transferability.transferabilityStatement",
-  "generated": "2026-11-26T15:52:00.264698+00:00",
+  "generated": "2026-11-30T11:58:27.595945+00:00",
   "result": true,
   "items": [
     {
@@ -101,10 +101,8 @@
             {
               "shaclFile": "_sources/transferability/transferabilityStatement/shapes.shacl",
               "focusNodes": {
-                "focal-shape:ArtifactDependency": {
-                  "nodes": [
-                    "<file:///github/workspace/ref-map>"
-                  ]
+                "focal-shape:NoConstraintsMeansNoConstraints": {
+                  "nodes": []
                 },
                 "focal-shape:ArtifactRefOnlyForInternalRoles": {
                   "nodes": [
@@ -113,33 +111,35 @@
                 },
                 "focal-shape:TransferabilityStatement": {
                   "nodes": [
-                    "_:Nf23d1e273253431796e6ba4f2092fea0"
+                    "_:Nf374e10bdcd74b1b8262b8cdf57f08ff"
+                  ]
+                },
+                "focal-shape:ArtifactIsGovernedByARule": {
+                  "nodes": [
+                    "_:Nf374e10bdcd74b1b8262b8cdf57f08ff"
+                  ]
+                },
+                "focal-shape:RuleCitesDeclaredConstraint": {
+                  "nodes": [
+                    "_:Nf374e10bdcd74b1b8262b8cdf57f08ff"
                   ]
                 },
                 "focal-shape:NoTrainingMeansNoTrainedOn": {
                   "nodes": []
                 },
-                "focal-shape:RuleCitesDeclaredConstraint": {
+                "focal-shape:ArtifactDependency": {
                   "nodes": [
-                    "_:Nf23d1e273253431796e6ba4f2092fea0"
+                    "<file:///github/workspace/ref-map>"
                   ]
                 },
                 "focal-shape:RuleCitesDeclaredArtifact": {
                   "nodes": [
-                    "_:Nf23d1e273253431796e6ba4f2092fea0"
-                  ]
-                },
-                "focal-shape:NoConstraintsMeansNoConstraints": {
-                  "nodes": []
-                },
-                "focal-shape:ArtifactIsGovernedByARule": {
-                  "nodes": [
-                    "_:Nf23d1e273253431796e6ba4f2092fea0"
+                    "_:Nf374e10bdcd74b1b8262b8cdf57f08ff"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/transferabilityStatement/shapes.shacl:\n - Shape focal-shape:ArtifactDependency: <file:///github/workspace/ref-map>\n - Shape focal-shape:ArtifactRefOnlyForInternalRoles: <file:///github/workspace/ref-map>\n - Shape focal-shape:TransferabilityStatement: _:Nf23d1e273253431796e6ba4f2092fea0\n - Shape focal-shape:NoTrainingMeansNoTrainedOn: *none*\n - Shape focal-shape:RuleCitesDeclaredConstraint: _:Nf23d1e273253431796e6ba4f2092fea0\n - Shape focal-shape:RuleCitesDeclaredArtifact: _:Nf23d1e273253431796e6ba4f2092fea0\n - Shape focal-shape:NoConstraintsMeansNoConstraints: *none*\n - Shape focal-shape:ArtifactIsGovernedByARule: _:Nf23d1e273253431796e6ba4f2092fea0\n"
+              "message": "Focus nodes for _sources/transferability/transferabilityStatement/shapes.shacl:\n - Shape focal-shape:NoConstraintsMeansNoConstraints: *none*\n - Shape focal-shape:ArtifactRefOnlyForInternalRoles: <file:///github/workspace/ref-map>\n - Shape focal-shape:TransferabilityStatement: _:Nf374e10bdcd74b1b8262b8cdf57f08ff\n - Shape focal-shape:ArtifactIsGovernedByARule: _:Nf374e10bdcd74b1b8262b8cdf57f08ff\n - Shape focal-shape:RuleCitesDeclaredConstraint: _:Nf374e10bdcd74b1b8262b8cdf57f08ff\n - Shape focal-shape:NoTrainingMeansNoTrainedOn: *none*\n - Shape focal-shape:ArtifactDependency: <file:///github/workspace/ref-map>\n - Shape focal-shape:RuleCitesDeclaredArtifact: _:Nf374e10bdcd74b1b8262b8cdf57f08ff\n"
             },
             {
               "op": "shacl-report",
@@ -151,13 +151,13 @@
             {
               "shaclFile": "_sources/transferability/acceptanceCriteria/shapes.shacl",
               "focusNodes": {
+                "focal-shape:TemporalRequirement": {
+                  "nodes": []
+                },
                 "focal-shape:AcceptanceCriteria": {
                   "nodes": []
                 },
                 "focal-shape:VariableRequirement": {
-                  "nodes": []
-                },
-                "focal-shape:TemporalRequirement": {
                   "nodes": []
                 },
                 "focal-shape:AcceptanceCriteriaStatesACriterion": {
@@ -165,7 +165,7 @@
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/acceptanceCriteria/shapes.shacl:\n - Shape focal-shape:AcceptanceCriteria: *none*\n - Shape focal-shape:VariableRequirement: *none*\n - Shape focal-shape:TemporalRequirement: *none*\n - Shape focal-shape:AcceptanceCriteriaStatesACriterion: *none*\n"
+              "message": "Focus nodes for _sources/transferability/acceptanceCriteria/shapes.shacl:\n - Shape focal-shape:TemporalRequirement: *none*\n - Shape focal-shape:AcceptanceCriteria: *none*\n - Shape focal-shape:VariableRequirement: *none*\n - Shape focal-shape:AcceptanceCriteriaStatesACriterion: *none*\n"
             },
             {
               "op": "shacl-report",
@@ -177,19 +177,13 @@
             {
               "shaclFile": "_sources/transferability/envelopeConstraint/shapes.shacl",
               "focusNodes": {
-                "focal-shape:VariableRange/sh:or/rdf:rest/rdf:first": {
-                  "nodes": []
-                },
-                "focal-shape:TemporalEnvelopeValue": {
-                  "nodes": []
-                },
-                "focal-shape:SpatialEnvelopeValue": {
-                  "nodes": []
-                },
-                "focal-shape:ScenarioMarkerIsAConcept": {
+                "focal-shape:NonGeometricEnvelopeValue": {
                   "nodes": []
                 },
                 "focal-shape:AnalogyNamesItsReference": {
+                  "nodes": []
+                },
+                "focal-shape:TemporalEnvelopeValue": {
                   "nodes": []
                 },
                 "focal-shape:EnvelopeConstraint": {
@@ -198,21 +192,27 @@
                 "focal-shape:VariableRange": {
                   "nodes": []
                 },
-                "focal-shape:GridStructureEnvelopeValue": {
+                "focal-shape:VariableRange/sh:or/rdf:rest/rdf:first": {
                   "nodes": []
                 },
                 "focal-shape:VariableRange/sh:or/rdf:first": {
                   "nodes": []
                 },
+                "focal-shape:ScenarioMarkerIsAConcept": {
+                  "nodes": []
+                },
+                "focal-shape:GridStructureEnvelopeValue": {
+                  "nodes": []
+                },
                 "focal-shape:GridTypeIsAConcept": {
                   "nodes": []
                 },
-                "focal-shape:NonGeometricEnvelopeValue": {
+                "focal-shape:SpatialEnvelopeValue": {
                   "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/envelopeConstraint/shapes.shacl:\n - Shape focal-shape:VariableRange/sh:or/rdf:rest/rdf:first: *none*\n - Shape focal-shape:TemporalEnvelopeValue: *none*\n - Shape focal-shape:SpatialEnvelopeValue: *none*\n - Shape focal-shape:ScenarioMarkerIsAConcept: *none*\n - Shape focal-shape:AnalogyNamesItsReference: *none*\n - Shape focal-shape:EnvelopeConstraint: *none*\n - Shape focal-shape:VariableRange: *none*\n - Shape focal-shape:GridStructureEnvelopeValue: *none*\n - Shape focal-shape:VariableRange/sh:or/rdf:first: *none*\n - Shape focal-shape:GridTypeIsAConcept: *none*\n - Shape focal-shape:NonGeometricEnvelopeValue: *none*\n"
+              "message": "Focus nodes for _sources/transferability/envelopeConstraint/shapes.shacl:\n - Shape focal-shape:NonGeometricEnvelopeValue: *none*\n - Shape focal-shape:AnalogyNamesItsReference: *none*\n - Shape focal-shape:TemporalEnvelopeValue: *none*\n - Shape focal-shape:EnvelopeConstraint: *none*\n - Shape focal-shape:VariableRange: *none*\n - Shape focal-shape:VariableRange/sh:or/rdf:rest/rdf:first: *none*\n - Shape focal-shape:VariableRange/sh:or/rdf:first: *none*\n - Shape focal-shape:ScenarioMarkerIsAConcept: *none*\n - Shape focal-shape:GridStructureEnvelopeValue: *none*\n - Shape focal-shape:GridTypeIsAConcept: *none*\n - Shape focal-shape:SpatialEnvelopeValue: *none*\n"
             },
             {
               "op": "shacl-report",
@@ -224,13 +224,10 @@
             {
               "shaclFile": "_sources/transferability/rule/shapes.shacl",
               "focusNodes": {
-                "focal-shape:TerminalActionNotAlongsideReuse": {
-                  "nodes": []
-                },
                 "focal-shape:RuleHasACondition": {
                   "nodes": []
                 },
-                "focal-shape:EnvelopeCondition": {
+                "focal-shape:TerminalActionNotAlongsideReuse": {
                   "nodes": []
                 },
                 "focal-shape:TerminalActionNamesWhatItAffects": {
@@ -241,10 +238,13 @@
                 },
                 "focal-shape:TransferabilityRule": {
                   "nodes": []
+                },
+                "focal-shape:EnvelopeCondition": {
+                  "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/rule/shapes.shacl:\n - Shape focal-shape:TerminalActionNotAlongsideReuse: *none*\n - Shape focal-shape:RuleHasACondition: *none*\n - Shape focal-shape:EnvelopeCondition: *none*\n - Shape focal-shape:TerminalActionNamesWhatItAffects: *none*\n - Shape focal-shape:OptionalRuleHasConsequence: *none*\n - Shape focal-shape:TransferabilityRule: *none*\n"
+              "message": "Focus nodes for _sources/transferability/rule/shapes.shacl:\n - Shape focal-shape:RuleHasACondition: *none*\n - Shape focal-shape:TerminalActionNotAlongsideReuse: *none*\n - Shape focal-shape:TerminalActionNamesWhatItAffects: *none*\n - Shape focal-shape:OptionalRuleHasConsequence: *none*\n - Shape focal-shape:TransferabilityRule: *none*\n - Shape focal-shape:EnvelopeCondition: *none*\n"
             }
           ]
         }
@@ -348,10 +348,8 @@
             {
               "shaclFile": "_sources/transferability/transferabilityStatement/shapes.shacl",
               "focusNodes": {
-                "focal-shape:ArtifactDependency": {
-                  "nodes": [
-                    "<file:///github/workspace/cube>"
-                  ]
+                "focal-shape:NoConstraintsMeansNoConstraints": {
+                  "nodes": []
                 },
                 "focal-shape:ArtifactRefOnlyForInternalRoles": {
                   "nodes": [
@@ -360,33 +358,35 @@
                 },
                 "focal-shape:TransferabilityStatement": {
                   "nodes": [
-                    "_:Nc5df38253caf414fb0ff726115a2f585"
+                    "_:Nc8891dfcf1164c55851659d9a1cd869d"
+                  ]
+                },
+                "focal-shape:ArtifactIsGovernedByARule": {
+                  "nodes": [
+                    "_:Nc8891dfcf1164c55851659d9a1cd869d"
+                  ]
+                },
+                "focal-shape:RuleCitesDeclaredConstraint": {
+                  "nodes": [
+                    "_:Nc8891dfcf1164c55851659d9a1cd869d"
                   ]
                 },
                 "focal-shape:NoTrainingMeansNoTrainedOn": {
                   "nodes": []
                 },
-                "focal-shape:RuleCitesDeclaredConstraint": {
+                "focal-shape:ArtifactDependency": {
                   "nodes": [
-                    "_:Nc5df38253caf414fb0ff726115a2f585"
+                    "<file:///github/workspace/cube>"
                   ]
                 },
                 "focal-shape:RuleCitesDeclaredArtifact": {
                   "nodes": [
-                    "_:Nc5df38253caf414fb0ff726115a2f585"
-                  ]
-                },
-                "focal-shape:NoConstraintsMeansNoConstraints": {
-                  "nodes": []
-                },
-                "focal-shape:ArtifactIsGovernedByARule": {
-                  "nodes": [
-                    "_:Nc5df38253caf414fb0ff726115a2f585"
+                    "_:Nc8891dfcf1164c55851659d9a1cd869d"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/transferabilityStatement/shapes.shacl:\n - Shape focal-shape:ArtifactDependency: <file:///github/workspace/cube>\n - Shape focal-shape:ArtifactRefOnlyForInternalRoles: <file:///github/workspace/cube>\n - Shape focal-shape:TransferabilityStatement: _:Nc5df38253caf414fb0ff726115a2f585\n - Shape focal-shape:NoTrainingMeansNoTrainedOn: *none*\n - Shape focal-shape:RuleCitesDeclaredConstraint: _:Nc5df38253caf414fb0ff726115a2f585\n - Shape focal-shape:RuleCitesDeclaredArtifact: _:Nc5df38253caf414fb0ff726115a2f585\n - Shape focal-shape:NoConstraintsMeansNoConstraints: *none*\n - Shape focal-shape:ArtifactIsGovernedByARule: _:Nc5df38253caf414fb0ff726115a2f585\n"
+              "message": "Focus nodes for _sources/transferability/transferabilityStatement/shapes.shacl:\n - Shape focal-shape:NoConstraintsMeansNoConstraints: *none*\n - Shape focal-shape:ArtifactRefOnlyForInternalRoles: <file:///github/workspace/cube>\n - Shape focal-shape:TransferabilityStatement: _:Nc8891dfcf1164c55851659d9a1cd869d\n - Shape focal-shape:ArtifactIsGovernedByARule: _:Nc8891dfcf1164c55851659d9a1cd869d\n - Shape focal-shape:RuleCitesDeclaredConstraint: _:Nc8891dfcf1164c55851659d9a1cd869d\n - Shape focal-shape:NoTrainingMeansNoTrainedOn: *none*\n - Shape focal-shape:ArtifactDependency: <file:///github/workspace/cube>\n - Shape focal-shape:RuleCitesDeclaredArtifact: _:Nc8891dfcf1164c55851659d9a1cd869d\n"
             },
             {
               "op": "shacl-report",
@@ -398,13 +398,13 @@
             {
               "shaclFile": "_sources/transferability/acceptanceCriteria/shapes.shacl",
               "focusNodes": {
+                "focal-shape:TemporalRequirement": {
+                  "nodes": []
+                },
                 "focal-shape:AcceptanceCriteria": {
                   "nodes": []
                 },
                 "focal-shape:VariableRequirement": {
-                  "nodes": []
-                },
-                "focal-shape:TemporalRequirement": {
                   "nodes": []
                 },
                 "focal-shape:AcceptanceCriteriaStatesACriterion": {
@@ -412,7 +412,7 @@
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/acceptanceCriteria/shapes.shacl:\n - Shape focal-shape:AcceptanceCriteria: *none*\n - Shape focal-shape:VariableRequirement: *none*\n - Shape focal-shape:TemporalRequirement: *none*\n - Shape focal-shape:AcceptanceCriteriaStatesACriterion: *none*\n"
+              "message": "Focus nodes for _sources/transferability/acceptanceCriteria/shapes.shacl:\n - Shape focal-shape:TemporalRequirement: *none*\n - Shape focal-shape:AcceptanceCriteria: *none*\n - Shape focal-shape:VariableRequirement: *none*\n - Shape focal-shape:AcceptanceCriteriaStatesACriterion: *none*\n"
             },
             {
               "op": "shacl-report",
@@ -424,19 +424,13 @@
             {
               "shaclFile": "_sources/transferability/envelopeConstraint/shapes.shacl",
               "focusNodes": {
-                "focal-shape:VariableRange/sh:or/rdf:rest/rdf:first": {
-                  "nodes": []
-                },
-                "focal-shape:TemporalEnvelopeValue": {
-                  "nodes": []
-                },
-                "focal-shape:SpatialEnvelopeValue": {
-                  "nodes": []
-                },
-                "focal-shape:ScenarioMarkerIsAConcept": {
+                "focal-shape:NonGeometricEnvelopeValue": {
                   "nodes": []
                 },
                 "focal-shape:AnalogyNamesItsReference": {
+                  "nodes": []
+                },
+                "focal-shape:TemporalEnvelopeValue": {
                   "nodes": []
                 },
                 "focal-shape:EnvelopeConstraint": {
@@ -445,21 +439,27 @@
                 "focal-shape:VariableRange": {
                   "nodes": []
                 },
-                "focal-shape:GridStructureEnvelopeValue": {
+                "focal-shape:VariableRange/sh:or/rdf:rest/rdf:first": {
                   "nodes": []
                 },
                 "focal-shape:VariableRange/sh:or/rdf:first": {
                   "nodes": []
                 },
+                "focal-shape:ScenarioMarkerIsAConcept": {
+                  "nodes": []
+                },
+                "focal-shape:GridStructureEnvelopeValue": {
+                  "nodes": []
+                },
                 "focal-shape:GridTypeIsAConcept": {
                   "nodes": []
                 },
-                "focal-shape:NonGeometricEnvelopeValue": {
+                "focal-shape:SpatialEnvelopeValue": {
                   "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/envelopeConstraint/shapes.shacl:\n - Shape focal-shape:VariableRange/sh:or/rdf:rest/rdf:first: *none*\n - Shape focal-shape:TemporalEnvelopeValue: *none*\n - Shape focal-shape:SpatialEnvelopeValue: *none*\n - Shape focal-shape:ScenarioMarkerIsAConcept: *none*\n - Shape focal-shape:AnalogyNamesItsReference: *none*\n - Shape focal-shape:EnvelopeConstraint: *none*\n - Shape focal-shape:VariableRange: *none*\n - Shape focal-shape:GridStructureEnvelopeValue: *none*\n - Shape focal-shape:VariableRange/sh:or/rdf:first: *none*\n - Shape focal-shape:GridTypeIsAConcept: *none*\n - Shape focal-shape:NonGeometricEnvelopeValue: *none*\n"
+              "message": "Focus nodes for _sources/transferability/envelopeConstraint/shapes.shacl:\n - Shape focal-shape:NonGeometricEnvelopeValue: *none*\n - Shape focal-shape:AnalogyNamesItsReference: *none*\n - Shape focal-shape:TemporalEnvelopeValue: *none*\n - Shape focal-shape:EnvelopeConstraint: *none*\n - Shape focal-shape:VariableRange: *none*\n - Shape focal-shape:VariableRange/sh:or/rdf:rest/rdf:first: *none*\n - Shape focal-shape:VariableRange/sh:or/rdf:first: *none*\n - Shape focal-shape:ScenarioMarkerIsAConcept: *none*\n - Shape focal-shape:GridStructureEnvelopeValue: *none*\n - Shape focal-shape:GridTypeIsAConcept: *none*\n - Shape focal-shape:SpatialEnvelopeValue: *none*\n"
             },
             {
               "op": "shacl-report",
@@ -471,13 +471,10 @@
             {
               "shaclFile": "_sources/transferability/rule/shapes.shacl",
               "focusNodes": {
-                "focal-shape:TerminalActionNotAlongsideReuse": {
-                  "nodes": []
-                },
                 "focal-shape:RuleHasACondition": {
                   "nodes": []
                 },
-                "focal-shape:EnvelopeCondition": {
+                "focal-shape:TerminalActionNotAlongsideReuse": {
                   "nodes": []
                 },
                 "focal-shape:TerminalActionNamesWhatItAffects": {
@@ -488,10 +485,13 @@
                 },
                 "focal-shape:TransferabilityRule": {
                   "nodes": []
+                },
+                "focal-shape:EnvelopeCondition": {
+                  "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/rule/shapes.shacl:\n - Shape focal-shape:TerminalActionNotAlongsideReuse: *none*\n - Shape focal-shape:RuleHasACondition: *none*\n - Shape focal-shape:EnvelopeCondition: *none*\n - Shape focal-shape:TerminalActionNamesWhatItAffects: *none*\n - Shape focal-shape:OptionalRuleHasConsequence: *none*\n - Shape focal-shape:TransferabilityRule: *none*\n"
+              "message": "Focus nodes for _sources/transferability/rule/shapes.shacl:\n - Shape focal-shape:RuleHasACondition: *none*\n - Shape focal-shape:TerminalActionNotAlongsideReuse: *none*\n - Shape focal-shape:TerminalActionNamesWhatItAffects: *none*\n - Shape focal-shape:OptionalRuleHasConsequence: *none*\n - Shape focal-shape:TransferabilityRule: *none*\n - Shape focal-shape:EnvelopeCondition: *none*\n"
             }
           ]
         }
@@ -569,8 +569,10 @@
             {
               "shaclFile": "_sources/transferability/transferabilityStatement/shapes.shacl",
               "focusNodes": {
-                "focal-shape:ArtifactDependency": {
-                  "nodes": []
+                "focal-shape:NoConstraintsMeansNoConstraints": {
+                  "nodes": [
+                    "_:Nf6d7a69b74fa4344a89058b26841e5cd"
+                  ]
                 },
                 "focal-shape:ArtifactRefOnlyForInternalRoles": {
                   "nodes": []
@@ -578,26 +580,24 @@
                 "focal-shape:TransferabilityStatement": {
                   "nodes": []
                 },
-                "focal-shape:NoTrainingMeansNoTrainedOn": {
+                "focal-shape:ArtifactIsGovernedByARule": {
                   "nodes": []
                 },
                 "focal-shape:RuleCitesDeclaredConstraint": {
                   "nodes": []
                 },
-                "focal-shape:RuleCitesDeclaredArtifact": {
+                "focal-shape:NoTrainingMeansNoTrainedOn": {
                   "nodes": []
                 },
-                "focal-shape:NoConstraintsMeansNoConstraints": {
-                  "nodes": [
-                    "_:Nfdc4c95568cb47b08c75e6afbb9d6f14"
-                  ]
+                "focal-shape:ArtifactDependency": {
+                  "nodes": []
                 },
-                "focal-shape:ArtifactIsGovernedByARule": {
+                "focal-shape:RuleCitesDeclaredArtifact": {
                   "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/transferabilityStatement/shapes.shacl:\n - Shape focal-shape:ArtifactDependency: *none*\n - Shape focal-shape:ArtifactRefOnlyForInternalRoles: *none*\n - Shape focal-shape:TransferabilityStatement: *none*\n - Shape focal-shape:NoTrainingMeansNoTrainedOn: *none*\n - Shape focal-shape:RuleCitesDeclaredConstraint: *none*\n - Shape focal-shape:RuleCitesDeclaredArtifact: *none*\n - Shape focal-shape:NoConstraintsMeansNoConstraints: _:Nfdc4c95568cb47b08c75e6afbb9d6f14\n - Shape focal-shape:ArtifactIsGovernedByARule: *none*\n"
+              "message": "Focus nodes for _sources/transferability/transferabilityStatement/shapes.shacl:\n - Shape focal-shape:NoConstraintsMeansNoConstraints: _:Nf6d7a69b74fa4344a89058b26841e5cd\n - Shape focal-shape:ArtifactRefOnlyForInternalRoles: *none*\n - Shape focal-shape:TransferabilityStatement: *none*\n - Shape focal-shape:ArtifactIsGovernedByARule: *none*\n - Shape focal-shape:RuleCitesDeclaredConstraint: *none*\n - Shape focal-shape:NoTrainingMeansNoTrainedOn: *none*\n - Shape focal-shape:ArtifactDependency: *none*\n - Shape focal-shape:RuleCitesDeclaredArtifact: *none*\n"
             },
             {
               "op": "shacl-report",
@@ -609,13 +609,13 @@
             {
               "shaclFile": "_sources/transferability/acceptanceCriteria/shapes.shacl",
               "focusNodes": {
+                "focal-shape:TemporalRequirement": {
+                  "nodes": []
+                },
                 "focal-shape:AcceptanceCriteria": {
                   "nodes": []
                 },
                 "focal-shape:VariableRequirement": {
-                  "nodes": []
-                },
-                "focal-shape:TemporalRequirement": {
                   "nodes": []
                 },
                 "focal-shape:AcceptanceCriteriaStatesACriterion": {
@@ -623,7 +623,7 @@
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/acceptanceCriteria/shapes.shacl:\n - Shape focal-shape:AcceptanceCriteria: *none*\n - Shape focal-shape:VariableRequirement: *none*\n - Shape focal-shape:TemporalRequirement: *none*\n - Shape focal-shape:AcceptanceCriteriaStatesACriterion: *none*\n"
+              "message": "Focus nodes for _sources/transferability/acceptanceCriteria/shapes.shacl:\n - Shape focal-shape:TemporalRequirement: *none*\n - Shape focal-shape:AcceptanceCriteria: *none*\n - Shape focal-shape:VariableRequirement: *none*\n - Shape focal-shape:AcceptanceCriteriaStatesACriterion: *none*\n"
             },
             {
               "op": "shacl-report",
@@ -635,19 +635,13 @@
             {
               "shaclFile": "_sources/transferability/envelopeConstraint/shapes.shacl",
               "focusNodes": {
-                "focal-shape:VariableRange/sh:or/rdf:rest/rdf:first": {
-                  "nodes": []
-                },
-                "focal-shape:TemporalEnvelopeValue": {
-                  "nodes": []
-                },
-                "focal-shape:SpatialEnvelopeValue": {
-                  "nodes": []
-                },
-                "focal-shape:ScenarioMarkerIsAConcept": {
+                "focal-shape:NonGeometricEnvelopeValue": {
                   "nodes": []
                 },
                 "focal-shape:AnalogyNamesItsReference": {
+                  "nodes": []
+                },
+                "focal-shape:TemporalEnvelopeValue": {
                   "nodes": []
                 },
                 "focal-shape:EnvelopeConstraint": {
@@ -656,21 +650,27 @@
                 "focal-shape:VariableRange": {
                   "nodes": []
                 },
-                "focal-shape:GridStructureEnvelopeValue": {
+                "focal-shape:VariableRange/sh:or/rdf:rest/rdf:first": {
                   "nodes": []
                 },
                 "focal-shape:VariableRange/sh:or/rdf:first": {
                   "nodes": []
                 },
+                "focal-shape:ScenarioMarkerIsAConcept": {
+                  "nodes": []
+                },
+                "focal-shape:GridStructureEnvelopeValue": {
+                  "nodes": []
+                },
                 "focal-shape:GridTypeIsAConcept": {
                   "nodes": []
                 },
-                "focal-shape:NonGeometricEnvelopeValue": {
+                "focal-shape:SpatialEnvelopeValue": {
                   "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/envelopeConstraint/shapes.shacl:\n - Shape focal-shape:VariableRange/sh:or/rdf:rest/rdf:first: *none*\n - Shape focal-shape:TemporalEnvelopeValue: *none*\n - Shape focal-shape:SpatialEnvelopeValue: *none*\n - Shape focal-shape:ScenarioMarkerIsAConcept: *none*\n - Shape focal-shape:AnalogyNamesItsReference: *none*\n - Shape focal-shape:EnvelopeConstraint: *none*\n - Shape focal-shape:VariableRange: *none*\n - Shape focal-shape:GridStructureEnvelopeValue: *none*\n - Shape focal-shape:VariableRange/sh:or/rdf:first: *none*\n - Shape focal-shape:GridTypeIsAConcept: *none*\n - Shape focal-shape:NonGeometricEnvelopeValue: *none*\n"
+              "message": "Focus nodes for _sources/transferability/envelopeConstraint/shapes.shacl:\n - Shape focal-shape:NonGeometricEnvelopeValue: *none*\n - Shape focal-shape:AnalogyNamesItsReference: *none*\n - Shape focal-shape:TemporalEnvelopeValue: *none*\n - Shape focal-shape:EnvelopeConstraint: *none*\n - Shape focal-shape:VariableRange: *none*\n - Shape focal-shape:VariableRange/sh:or/rdf:rest/rdf:first: *none*\n - Shape focal-shape:VariableRange/sh:or/rdf:first: *none*\n - Shape focal-shape:ScenarioMarkerIsAConcept: *none*\n - Shape focal-shape:GridStructureEnvelopeValue: *none*\n - Shape focal-shape:GridTypeIsAConcept: *none*\n - Shape focal-shape:SpatialEnvelopeValue: *none*\n"
             },
             {
               "op": "shacl-report",
@@ -682,13 +682,10 @@
             {
               "shaclFile": "_sources/transferability/rule/shapes.shacl",
               "focusNodes": {
-                "focal-shape:TerminalActionNotAlongsideReuse": {
-                  "nodes": []
-                },
                 "focal-shape:RuleHasACondition": {
                   "nodes": []
                 },
-                "focal-shape:EnvelopeCondition": {
+                "focal-shape:TerminalActionNotAlongsideReuse": {
                   "nodes": []
                 },
                 "focal-shape:TerminalActionNamesWhatItAffects": {
@@ -699,10 +696,13 @@
                 },
                 "focal-shape:TransferabilityRule": {
                   "nodes": []
+                },
+                "focal-shape:EnvelopeCondition": {
+                  "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/rule/shapes.shacl:\n - Shape focal-shape:TerminalActionNotAlongsideReuse: *none*\n - Shape focal-shape:RuleHasACondition: *none*\n - Shape focal-shape:EnvelopeCondition: *none*\n - Shape focal-shape:TerminalActionNamesWhatItAffects: *none*\n - Shape focal-shape:OptionalRuleHasConsequence: *none*\n - Shape focal-shape:TransferabilityRule: *none*\n"
+              "message": "Focus nodes for _sources/transferability/rule/shapes.shacl:\n - Shape focal-shape:RuleHasACondition: *none*\n - Shape focal-shape:TerminalActionNotAlongsideReuse: *none*\n - Shape focal-shape:TerminalActionNamesWhatItAffects: *none*\n - Shape focal-shape:OptionalRuleHasConsequence: *none*\n - Shape focal-shape:TransferabilityRule: *none*\n - Shape focal-shape:EnvelopeCondition: *none*\n"
             }
           ]
         }
@@ -780,10 +780,8 @@
             {
               "shaclFile": "_sources/transferability/transferabilityStatement/shapes.shacl",
               "focusNodes": {
-                "focal-shape:ArtifactDependency": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/transferability-statement/data-cube>"
-                  ]
+                "focal-shape:NoConstraintsMeansNoConstraints": {
+                  "nodes": []
                 },
                 "focal-shape:ArtifactRefOnlyForInternalRoles": {
                   "nodes": [
@@ -792,33 +790,35 @@
                 },
                 "focal-shape:TransferabilityStatement": {
                   "nodes": [
-                    "_:Na07eefd39a2f4a02af94ecfae335e291"
+                    "_:N8320215082734fbebf10b938b5d951ec"
+                  ]
+                },
+                "focal-shape:ArtifactIsGovernedByARule": {
+                  "nodes": [
+                    "_:N8320215082734fbebf10b938b5d951ec"
+                  ]
+                },
+                "focal-shape:RuleCitesDeclaredConstraint": {
+                  "nodes": [
+                    "_:N8320215082734fbebf10b938b5d951ec"
                   ]
                 },
                 "focal-shape:NoTrainingMeansNoTrainedOn": {
                   "nodes": []
                 },
-                "focal-shape:RuleCitesDeclaredConstraint": {
+                "focal-shape:ArtifactDependency": {
                   "nodes": [
-                    "_:Na07eefd39a2f4a02af94ecfae335e291"
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/transferability-statement/data-cube>"
                   ]
                 },
                 "focal-shape:RuleCitesDeclaredArtifact": {
                   "nodes": [
-                    "_:Na07eefd39a2f4a02af94ecfae335e291"
-                  ]
-                },
-                "focal-shape:NoConstraintsMeansNoConstraints": {
-                  "nodes": []
-                },
-                "focal-shape:ArtifactIsGovernedByARule": {
-                  "nodes": [
-                    "_:Na07eefd39a2f4a02af94ecfae335e291"
+                    "_:N8320215082734fbebf10b938b5d951ec"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/transferabilityStatement/shapes.shacl:\n - Shape focal-shape:ArtifactDependency: <https://w3id.org/ogc/hosted/focal/transferability/examples/transferability-statement/data-cube>\n - Shape focal-shape:ArtifactRefOnlyForInternalRoles: <https://w3id.org/ogc/hosted/focal/transferability/examples/transferability-statement/data-cube>\n - Shape focal-shape:TransferabilityStatement: _:Na07eefd39a2f4a02af94ecfae335e291\n - Shape focal-shape:NoTrainingMeansNoTrainedOn: *none*\n - Shape focal-shape:RuleCitesDeclaredConstraint: _:Na07eefd39a2f4a02af94ecfae335e291\n - Shape focal-shape:RuleCitesDeclaredArtifact: _:Na07eefd39a2f4a02af94ecfae335e291\n - Shape focal-shape:NoConstraintsMeansNoConstraints: *none*\n - Shape focal-shape:ArtifactIsGovernedByARule: _:Na07eefd39a2f4a02af94ecfae335e291\n"
+              "message": "Focus nodes for _sources/transferability/transferabilityStatement/shapes.shacl:\n - Shape focal-shape:NoConstraintsMeansNoConstraints: *none*\n - Shape focal-shape:ArtifactRefOnlyForInternalRoles: <https://w3id.org/ogc/hosted/focal/transferability/examples/transferability-statement/data-cube>\n - Shape focal-shape:TransferabilityStatement: _:N8320215082734fbebf10b938b5d951ec\n - Shape focal-shape:ArtifactIsGovernedByARule: _:N8320215082734fbebf10b938b5d951ec\n - Shape focal-shape:RuleCitesDeclaredConstraint: _:N8320215082734fbebf10b938b5d951ec\n - Shape focal-shape:NoTrainingMeansNoTrainedOn: *none*\n - Shape focal-shape:ArtifactDependency: <https://w3id.org/ogc/hosted/focal/transferability/examples/transferability-statement/data-cube>\n - Shape focal-shape:RuleCitesDeclaredArtifact: _:N8320215082734fbebf10b938b5d951ec\n"
             },
             {
               "op": "shacl-report",
@@ -830,13 +830,13 @@
             {
               "shaclFile": "_sources/transferability/acceptanceCriteria/shapes.shacl",
               "focusNodes": {
+                "focal-shape:TemporalRequirement": {
+                  "nodes": []
+                },
                 "focal-shape:AcceptanceCriteria": {
                   "nodes": []
                 },
                 "focal-shape:VariableRequirement": {
-                  "nodes": []
-                },
-                "focal-shape:TemporalRequirement": {
                   "nodes": []
                 },
                 "focal-shape:AcceptanceCriteriaStatesACriterion": {
@@ -844,7 +844,7 @@
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/acceptanceCriteria/shapes.shacl:\n - Shape focal-shape:AcceptanceCriteria: *none*\n - Shape focal-shape:VariableRequirement: *none*\n - Shape focal-shape:TemporalRequirement: *none*\n - Shape focal-shape:AcceptanceCriteriaStatesACriterion: *none*\n"
+              "message": "Focus nodes for _sources/transferability/acceptanceCriteria/shapes.shacl:\n - Shape focal-shape:TemporalRequirement: *none*\n - Shape focal-shape:AcceptanceCriteria: *none*\n - Shape focal-shape:VariableRequirement: *none*\n - Shape focal-shape:AcceptanceCriteriaStatesACriterion: *none*\n"
             },
             {
               "op": "shacl-report",
@@ -856,19 +856,13 @@
             {
               "shaclFile": "_sources/transferability/envelopeConstraint/shapes.shacl",
               "focusNodes": {
-                "focal-shape:VariableRange/sh:or/rdf:rest/rdf:first": {
-                  "nodes": []
-                },
-                "focal-shape:TemporalEnvelopeValue": {
-                  "nodes": []
-                },
-                "focal-shape:SpatialEnvelopeValue": {
-                  "nodes": []
-                },
-                "focal-shape:ScenarioMarkerIsAConcept": {
+                "focal-shape:NonGeometricEnvelopeValue": {
                   "nodes": []
                 },
                 "focal-shape:AnalogyNamesItsReference": {
+                  "nodes": []
+                },
+                "focal-shape:TemporalEnvelopeValue": {
                   "nodes": []
                 },
                 "focal-shape:EnvelopeConstraint": {
@@ -877,21 +871,27 @@
                 "focal-shape:VariableRange": {
                   "nodes": []
                 },
-                "focal-shape:GridStructureEnvelopeValue": {
+                "focal-shape:VariableRange/sh:or/rdf:rest/rdf:first": {
                   "nodes": []
                 },
                 "focal-shape:VariableRange/sh:or/rdf:first": {
                   "nodes": []
                 },
+                "focal-shape:ScenarioMarkerIsAConcept": {
+                  "nodes": []
+                },
+                "focal-shape:GridStructureEnvelopeValue": {
+                  "nodes": []
+                },
                 "focal-shape:GridTypeIsAConcept": {
                   "nodes": []
                 },
-                "focal-shape:NonGeometricEnvelopeValue": {
+                "focal-shape:SpatialEnvelopeValue": {
                   "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/envelopeConstraint/shapes.shacl:\n - Shape focal-shape:VariableRange/sh:or/rdf:rest/rdf:first: *none*\n - Shape focal-shape:TemporalEnvelopeValue: *none*\n - Shape focal-shape:SpatialEnvelopeValue: *none*\n - Shape focal-shape:ScenarioMarkerIsAConcept: *none*\n - Shape focal-shape:AnalogyNamesItsReference: *none*\n - Shape focal-shape:EnvelopeConstraint: *none*\n - Shape focal-shape:VariableRange: *none*\n - Shape focal-shape:GridStructureEnvelopeValue: *none*\n - Shape focal-shape:VariableRange/sh:or/rdf:first: *none*\n - Shape focal-shape:GridTypeIsAConcept: *none*\n - Shape focal-shape:NonGeometricEnvelopeValue: *none*\n"
+              "message": "Focus nodes for _sources/transferability/envelopeConstraint/shapes.shacl:\n - Shape focal-shape:NonGeometricEnvelopeValue: *none*\n - Shape focal-shape:AnalogyNamesItsReference: *none*\n - Shape focal-shape:TemporalEnvelopeValue: *none*\n - Shape focal-shape:EnvelopeConstraint: *none*\n - Shape focal-shape:VariableRange: *none*\n - Shape focal-shape:VariableRange/sh:or/rdf:rest/rdf:first: *none*\n - Shape focal-shape:VariableRange/sh:or/rdf:first: *none*\n - Shape focal-shape:ScenarioMarkerIsAConcept: *none*\n - Shape focal-shape:GridStructureEnvelopeValue: *none*\n - Shape focal-shape:GridTypeIsAConcept: *none*\n - Shape focal-shape:SpatialEnvelopeValue: *none*\n"
             },
             {
               "op": "shacl-report",
@@ -903,22 +903,19 @@
             {
               "shaclFile": "_sources/transferability/rule/shapes.shacl",
               "focusNodes": {
-                "focal-shape:TerminalActionNotAlongsideReuse": {
-                  "nodes": [
-                    "_:N9df8ffdfebbc402594d142aa7a60f987"
-                  ]
-                },
                 "focal-shape:RuleHasACondition": {
                   "nodes": [
-                    "_:N9df8ffdfebbc402594d142aa7a60f987"
+                    "_:Ne015d51e2d554644b654b56f526f1f15"
                   ]
                 },
-                "focal-shape:EnvelopeCondition": {
-                  "nodes": []
+                "focal-shape:TerminalActionNotAlongsideReuse": {
+                  "nodes": [
+                    "_:Ne015d51e2d554644b654b56f526f1f15"
+                  ]
                 },
                 "focal-shape:TerminalActionNamesWhatItAffects": {
                   "nodes": [
-                    "_:N9df8ffdfebbc402594d142aa7a60f987"
+                    "_:Ne015d51e2d554644b654b56f526f1f15"
                   ]
                 },
                 "focal-shape:OptionalRuleHasConsequence": {
@@ -926,12 +923,15 @@
                 },
                 "focal-shape:TransferabilityRule": {
                   "nodes": [
-                    "_:N9df8ffdfebbc402594d142aa7a60f987"
+                    "_:Ne015d51e2d554644b654b56f526f1f15"
                   ]
+                },
+                "focal-shape:EnvelopeCondition": {
+                  "nodes": []
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/rule/shapes.shacl:\n - Shape focal-shape:TerminalActionNotAlongsideReuse: _:N9df8ffdfebbc402594d142aa7a60f987\n - Shape focal-shape:RuleHasACondition: _:N9df8ffdfebbc402594d142aa7a60f987\n - Shape focal-shape:EnvelopeCondition: *none*\n - Shape focal-shape:TerminalActionNamesWhatItAffects: _:N9df8ffdfebbc402594d142aa7a60f987\n - Shape focal-shape:OptionalRuleHasConsequence: *none*\n - Shape focal-shape:TransferabilityRule: _:N9df8ffdfebbc402594d142aa7a60f987\n"
+              "message": "Focus nodes for _sources/transferability/rule/shapes.shacl:\n - Shape focal-shape:RuleHasACondition: _:Ne015d51e2d554644b654b56f526f1f15\n - Shape focal-shape:TerminalActionNotAlongsideReuse: _:Ne015d51e2d554644b654b56f526f1f15\n - Shape focal-shape:TerminalActionNamesWhatItAffects: _:Ne015d51e2d554644b654b56f526f1f15\n - Shape focal-shape:OptionalRuleHasConsequence: *none*\n - Shape focal-shape:TransferabilityRule: _:Ne015d51e2d554644b654b56f526f1f15\n - Shape focal-shape:EnvelopeCondition: *none*\n"
             }
           ]
         }

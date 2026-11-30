@@ -37,7 +37,7 @@ x-bblocks-metadata:
   itemIdentifier: ogc.focal.transferability.notes
   register: https://ogcincubator.github.io/bblocks-focal/build/register.json
   version: '0.3'
-  dateOfLastChange: '2026-11-26'
+  dateOfLastChange: '2026-09-03'
 
 ```
 

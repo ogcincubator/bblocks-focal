@@ -2,7 +2,7 @@
   "title": "Validation report for ogc.focal.transferability.acceptanceCriteria - FOCAL Artifact Acceptance Criteria",
   "bblockName": "FOCAL Artifact Acceptance Criteria",
   "bblockId": "ogc.focal.transferability.acceptanceCriteria",
-  "generated": "2026-11-26T15:51:57.289752+00:00",
+  "generated": "2026-11-30T11:58:24.777656+00:00",
   "result": true,
   "items": [
     {
@@ -88,13 +88,13 @@
             {
               "shaclFile": "_sources/transferability/acceptanceCriteria/shapes.shacl",
               "focusNodes": {
+                "focal-shape:TemporalRequirement": {
+                  "nodes": []
+                },
                 "focal-shape:AcceptanceCriteria": {
                   "nodes": []
                 },
                 "focal-shape:VariableRequirement": {
-                  "nodes": []
-                },
-                "focal-shape:TemporalRequirement": {
                   "nodes": []
                 },
                 "focal-shape:AcceptanceCriteriaStatesACriterion": {
@@ -102,7 +102,7 @@
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/acceptanceCriteria/shapes.shacl:\n - Shape focal-shape:AcceptanceCriteria: *none*\n - Shape focal-shape:VariableRequirement: *none*\n - Shape focal-shape:TemporalRequirement: *none*\n - Shape focal-shape:AcceptanceCriteriaStatesACriterion: *none*\n"
+              "message": "Focus nodes for _sources/transferability/acceptanceCriteria/shapes.shacl:\n - Shape focal-shape:TemporalRequirement: *none*\n - Shape focal-shape:AcceptanceCriteria: *none*\n - Shape focal-shape:VariableRequirement: *none*\n - Shape focal-shape:AcceptanceCriteriaStatesACriterion: *none*\n"
             }
           ]
         }
@@ -191,13 +191,13 @@
             {
               "shaclFile": "_sources/transferability/acceptanceCriteria/shapes.shacl",
               "focusNodes": {
+                "focal-shape:TemporalRequirement": {
+                  "nodes": []
+                },
                 "focal-shape:AcceptanceCriteria": {
                   "nodes": []
                 },
                 "focal-shape:VariableRequirement": {
-                  "nodes": []
-                },
-                "focal-shape:TemporalRequirement": {
                   "nodes": []
                 },
                 "focal-shape:AcceptanceCriteriaStatesACriterion": {
@@ -205,7 +205,7 @@
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/acceptanceCriteria/shapes.shacl:\n - Shape focal-shape:AcceptanceCriteria: *none*\n - Shape focal-shape:VariableRequirement: *none*\n - Shape focal-shape:TemporalRequirement: *none*\n - Shape focal-shape:AcceptanceCriteriaStatesACriterion: *none*\n"
+              "message": "Focus nodes for _sources/transferability/acceptanceCriteria/shapes.shacl:\n - Shape focal-shape:TemporalRequirement: *none*\n - Shape focal-shape:AcceptanceCriteria: *none*\n - Shape focal-shape:VariableRequirement: *none*\n - Shape focal-shape:AcceptanceCriteriaStatesACriterion: *none*\n"
             }
           ]
         }
@@ -294,13 +294,13 @@
             {
               "shaclFile": "_sources/transferability/acceptanceCriteria/shapes.shacl",
               "focusNodes": {
+                "focal-shape:TemporalRequirement": {
+                  "nodes": []
+                },
                 "focal-shape:AcceptanceCriteria": {
                   "nodes": []
                 },
                 "focal-shape:VariableRequirement": {
-                  "nodes": []
-                },
-                "focal-shape:TemporalRequirement": {
                   "nodes": []
                 },
                 "focal-shape:AcceptanceCriteriaStatesACriterion": {
@@ -308,7 +308,7 @@
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/acceptanceCriteria/shapes.shacl:\n - Shape focal-shape:AcceptanceCriteria: *none*\n - Shape focal-shape:VariableRequirement: *none*\n - Shape focal-shape:TemporalRequirement: *none*\n - Shape focal-shape:AcceptanceCriteriaStatesACriterion: *none*\n"
+              "message": "Focus nodes for _sources/transferability/acceptanceCriteria/shapes.shacl:\n - Shape focal-shape:TemporalRequirement: *none*\n - Shape focal-shape:AcceptanceCriteria: *none*\n - Shape focal-shape:VariableRequirement: *none*\n - Shape focal-shape:AcceptanceCriteriaStatesACriterion: *none*\n"
             }
           ]
         }
@@ -386,13 +386,13 @@
             {
               "shaclFile": "_sources/transferability/acceptanceCriteria/shapes.shacl",
               "focusNodes": {
+                "focal-shape:TemporalRequirement": {
+                  "nodes": []
+                },
                 "focal-shape:AcceptanceCriteria": {
                   "nodes": []
                 },
                 "focal-shape:VariableRequirement": {
-                  "nodes": []
-                },
-                "focal-shape:TemporalRequirement": {
                   "nodes": []
                 },
                 "focal-shape:AcceptanceCriteriaStatesACriterion": {
@@ -400,7 +400,7 @@
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/acceptanceCriteria/shapes.shacl:\n - Shape focal-shape:AcceptanceCriteria: *none*\n - Shape focal-shape:VariableRequirement: *none*\n - Shape focal-shape:TemporalRequirement: *none*\n - Shape focal-shape:AcceptanceCriteriaStatesACriterion: *none*\n"
+              "message": "Focus nodes for _sources/transferability/acceptanceCriteria/shapes.shacl:\n - Shape focal-shape:TemporalRequirement: *none*\n - Shape focal-shape:AcceptanceCriteria: *none*\n - Shape focal-shape:VariableRequirement: *none*\n - Shape focal-shape:AcceptanceCriteriaStatesACriterion: *none*\n"
             }
           ]
         }
@@ -478,13 +478,13 @@
             {
               "shaclFile": "_sources/transferability/acceptanceCriteria/shapes.shacl",
               "focusNodes": {
+                "focal-shape:TemporalRequirement": {
+                  "nodes": []
+                },
                 "focal-shape:AcceptanceCriteria": {
                   "nodes": []
                 },
                 "focal-shape:VariableRequirement": {
-                  "nodes": []
-                },
-                "focal-shape:TemporalRequirement": {
                   "nodes": []
                 },
                 "focal-shape:AcceptanceCriteriaStatesACriterion": {
@@ -492,7 +492,7 @@
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/acceptanceCriteria/shapes.shacl:\n - Shape focal-shape:AcceptanceCriteria: *none*\n - Shape focal-shape:VariableRequirement: *none*\n - Shape focal-shape:TemporalRequirement: *none*\n - Shape focal-shape:AcceptanceCriteriaStatesACriterion: *none*\n"
+              "message": "Focus nodes for _sources/transferability/acceptanceCriteria/shapes.shacl:\n - Shape focal-shape:TemporalRequirement: *none*\n - Shape focal-shape:AcceptanceCriteria: *none*\n - Shape focal-shape:VariableRequirement: *none*\n - Shape focal-shape:AcceptanceCriteriaStatesACriterion: *none*\n"
             }
           ]
         }
@@ -570,13 +570,13 @@
             {
               "shaclFile": "_sources/transferability/acceptanceCriteria/shapes.shacl",
               "focusNodes": {
+                "focal-shape:TemporalRequirement": {
+                  "nodes": []
+                },
                 "focal-shape:AcceptanceCriteria": {
                   "nodes": []
                 },
                 "focal-shape:VariableRequirement": {
-                  "nodes": []
-                },
-                "focal-shape:TemporalRequirement": {
                   "nodes": []
                 },
                 "focal-shape:AcceptanceCriteriaStatesACriterion": {
@@ -584,7 +584,7 @@
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/acceptanceCriteria/shapes.shacl:\n - Shape focal-shape:AcceptanceCriteria: *none*\n - Shape focal-shape:VariableRequirement: *none*\n - Shape focal-shape:TemporalRequirement: *none*\n - Shape focal-shape:AcceptanceCriteriaStatesACriterion: *none*\n"
+              "message": "Focus nodes for _sources/transferability/acceptanceCriteria/shapes.shacl:\n - Shape focal-shape:TemporalRequirement: *none*\n - Shape focal-shape:AcceptanceCriteria: *none*\n - Shape focal-shape:VariableRequirement: *none*\n - Shape focal-shape:AcceptanceCriteriaStatesACriterion: *none*\n"
             }
           ]
         }
@@ -662,13 +662,13 @@
             {
               "shaclFile": "_sources/transferability/acceptanceCriteria/shapes.shacl",
               "focusNodes": {
+                "focal-shape:TemporalRequirement": {
+                  "nodes": []
+                },
                 "focal-shape:AcceptanceCriteria": {
                   "nodes": []
                 },
                 "focal-shape:VariableRequirement": {
-                  "nodes": []
-                },
-                "focal-shape:TemporalRequirement": {
                   "nodes": []
                 },
                 "focal-shape:AcceptanceCriteriaStatesACriterion": {
@@ -676,7 +676,7 @@
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/acceptanceCriteria/shapes.shacl:\n - Shape focal-shape:AcceptanceCriteria: *none*\n - Shape focal-shape:VariableRequirement: *none*\n - Shape focal-shape:TemporalRequirement: *none*\n - Shape focal-shape:AcceptanceCriteriaStatesACriterion: *none*\n"
+              "message": "Focus nodes for _sources/transferability/acceptanceCriteria/shapes.shacl:\n - Shape focal-shape:TemporalRequirement: *none*\n - Shape focal-shape:AcceptanceCriteria: *none*\n - Shape focal-shape:VariableRequirement: *none*\n - Shape focal-shape:AcceptanceCriteriaStatesACriterion: *none*\n"
             }
           ]
         }
