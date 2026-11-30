@@ -2,7 +2,7 @@
   "title": "Validation report for ogc.focal.transferability.envelopeConstraint - FOCAL Transferability Envelope Constraint",
   "bblockName": "FOCAL Transferability Envelope Constraint",
   "bblockId": "ogc.focal.transferability.envelopeConstraint",
-  "generated": "2026-11-30T11:58:25.931001+00:00",
+  "generated": "2026-11-30T17:02:54.192898+00:00",
   "result": true,
   "items": [
     {
@@ -103,6 +103,32 @@
             {
               "shaclFile": "_sources/transferability/envelopeConstraint/shapes.shacl",
               "focusNodes": {
+                "focal-shape:VariableRange/sh:or/rdf:rest/rdf:first": {
+                  "nodes": []
+                },
+                "focal-shape:VariableRange": {
+                  "nodes": []
+                },
+                "focal-shape:TemporalEnvelopeValue": {
+                  "nodes": [
+                    "<file:///github/workspace/s>"
+                  ]
+                },
+                "focal-shape:GridTypeIsAConcept": {
+                  "nodes": [
+                    "<file:///github/workspace/s>/focal-transf-prop:value"
+                  ]
+                },
+                "focal-shape:GridStructureEnvelopeValue": {
+                  "nodes": [
+                    "<file:///github/workspace/s>"
+                  ]
+                },
+                "focal-shape:EnvelopeConstraint": {
+                  "nodes": [
+                    "<file:///github/workspace/s>"
+                  ]
+                },
                 "focal-shape:NonGeometricEnvelopeValue": {
                   "nodes": [
                     "<file:///github/workspace/s>"
@@ -113,48 +139,22 @@
                     "<file:///github/workspace/s>/focal-transf-prop:value"
                   ]
                 },
-                "focal-shape:VariableRange/sh:or/rdf:rest/rdf:first": {
-                  "nodes": []
-                },
-                "focal-shape:TemporalEnvelopeValue": {
+                "focal-shape:SpatialEnvelopeValue": {
                   "nodes": [
                     "<file:///github/workspace/s>"
                   ]
-                },
-                "focal-shape:EnvelopeConstraint": {
-                  "nodes": [
-                    "<file:///github/workspace/s>"
-                  ]
-                },
-                "focal-shape:VariableRange": {
-                  "nodes": []
                 },
                 "focal-shape:ScenarioMarkerIsAConcept": {
                   "nodes": [
                     "<file:///github/workspace/s>/focal-transf-prop:value"
                   ]
                 },
-                "focal-shape:GridStructureEnvelopeValue": {
-                  "nodes": [
-                    "<file:///github/workspace/s>"
-                  ]
-                },
-                "focal-shape:GridTypeIsAConcept": {
-                  "nodes": [
-                    "<file:///github/workspace/s>/focal-transf-prop:value"
-                  ]
-                },
                 "focal-shape:VariableRange/sh:or/rdf:first": {
                   "nodes": []
-                },
-                "focal-shape:SpatialEnvelopeValue": {
-                  "nodes": [
-                    "<file:///github/workspace/s>"
-                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/envelopeConstraint/shapes.shacl:\n - Shape focal-shape:NonGeometricEnvelopeValue: <file:///github/workspace/s>\n - Shape focal-shape:AnalogyNamesItsReference: <file:///github/workspace/s>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:rest/rdf:first: *none*\n - Shape focal-shape:TemporalEnvelopeValue: <file:///github/workspace/s>\n - Shape focal-shape:EnvelopeConstraint: <file:///github/workspace/s>\n - Shape focal-shape:VariableRange: *none*\n - Shape focal-shape:ScenarioMarkerIsAConcept: <file:///github/workspace/s>/focal-transf-prop:value\n - Shape focal-shape:GridStructureEnvelopeValue: <file:///github/workspace/s>\n - Shape focal-shape:GridTypeIsAConcept: <file:///github/workspace/s>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:first: *none*\n - Shape focal-shape:SpatialEnvelopeValue: <file:///github/workspace/s>\n"
+              "message": "Focus nodes for _sources/transferability/envelopeConstraint/shapes.shacl:\n - Shape focal-shape:VariableRange/sh:or/rdf:rest/rdf:first: *none*\n - Shape focal-shape:VariableRange: *none*\n - Shape focal-shape:TemporalEnvelopeValue: <file:///github/workspace/s>\n - Shape focal-shape:GridTypeIsAConcept: <file:///github/workspace/s>/focal-transf-prop:value\n - Shape focal-shape:GridStructureEnvelopeValue: <file:///github/workspace/s>\n - Shape focal-shape:EnvelopeConstraint: <file:///github/workspace/s>\n - Shape focal-shape:NonGeometricEnvelopeValue: <file:///github/workspace/s>\n - Shape focal-shape:AnalogyNamesItsReference: <file:///github/workspace/s>/focal-transf-prop:value\n - Shape focal-shape:SpatialEnvelopeValue: <file:///github/workspace/s>\n - Shape focal-shape:ScenarioMarkerIsAConcept: <file:///github/workspace/s>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:first: *none*\n"
             }
           ]
         }
@@ -236,28 +236,56 @@
             {
               "op": "shacl-report",
               "shaclFile": "_sources/transferability/envelopeConstraint/shapes.shacl",
-              "graph": "@prefix focal-prop: <https://w3id.org/ogc/hosted/focal/transferability/properties/> .\n@prefix focal-shape: <https://w3id.org/ogc/hosted/focal/transferability/shapes/> .\n@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms false ;\n    sh:result [ a sh:ValidationResult ;\n            sh:focusNode _:Nf2a722fc31be4efca774e34a30a1b029 ;\n            sh:resultMessage \"Node [ <https://w3id.org/ogc/hosted/focal/transferability/properties/variableName> Literal(\\\"age\\\") ] must conform to one or more shapes in [ sh:property [ sh:minCount Literal(\\\"1\\\", datatype=xsd:integer) ; sh:path focal-prop:minimum ] ] , [ sh:property [ sh:minCount Literal(\\\"1\\\", datatype=xsd:integer) ; sh:path focal-prop:maximum ] ]\" ;\n            sh:resultSeverity sh:Violation ;\n            sh:sourceConstraintComponent sh:OrConstraintComponent ;\n            sh:sourceShape focal-shape:VariableRange ;\n            sh:value _:Nf2a722fc31be4efca774e34a30a1b029 ] .\n\n_:Nf2a722fc31be4efca774e34a30a1b029 focal-prop:variableName \"age\" .\n\n",
+              "graph": "@prefix focal-prop: <https://w3id.org/ogc/hosted/focal/transferability/properties/> .\n@prefix focal-shape: <https://w3id.org/ogc/hosted/focal/transferability/shapes/> .\n@prefix sh: <http://www.w3.org/ns/shacl#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n[] a sh:ValidationReport ;\n    sh:conforms false ;\n    sh:result [ a sh:ValidationResult ;\n            sh:focusNode _:Na0614f613fcc4de8b90094a525ab0f58 ;\n            sh:resultMessage \"Node [ <https://w3id.org/ogc/hosted/focal/transferability/properties/variableName> Literal(\\\"age\\\") ] must conform to one or more shapes in [ sh:property [ sh:minCount Literal(\\\"1\\\", datatype=xsd:integer) ; sh:path focal-prop:minimum ] ] , [ sh:property [ sh:minCount Literal(\\\"1\\\", datatype=xsd:integer) ; sh:path focal-prop:maximum ] ]\" ;\n            sh:resultSeverity sh:Violation ;\n            sh:sourceConstraintComponent sh:OrConstraintComponent ;\n            sh:sourceShape focal-shape:VariableRange ;\n            sh:value _:Na0614f613fcc4de8b90094a525ab0f58 ] .\n\n_:Na0614f613fcc4de8b90094a525ab0f58 focal-prop:variableName \"age\" .\n\n",
               "isError": false,
               "message": "Validation result for _sources/transferability/envelopeConstraint/shapes.shacl: 1 violation"
             },
             {
               "op": "shacl-result",
               "resultSeverity": "http://www.w3.org/ns/shacl#Violation",
-              "focusNode": "Nf2a722fc31be4efca774e34a30a1b029",
+              "focusNode": "Na0614f613fcc4de8b90094a525ab0f58",
               "resultPath": null,
               "sourceConstraintComponent": "http://www.w3.org/ns/shacl#OrConstraintComponent",
               "sourceShape": "https://w3id.org/ogc/hosted/focal/transferability/shapes/VariableRange",
               "sourceShapeDescription": "focal-shape:VariableRange",
-              "value": "_:Nf2a722fc31be4efca774e34a30a1b029",
+              "value": "_:Na0614f613fcc4de8b90094a525ab0f58",
               "resultMessage": "Node [ <https://w3id.org/ogc/hosted/focal/transferability/properties/variableName> Literal(\"age\") ] must conform to one or more shapes in [ sh:property [ sh:minCount Literal(\"1\", datatype=xsd:integer) ; sh:path focal-prop:minimum ] ] , [ sh:property [ sh:minCount Literal(\"1\", datatype=xsd:integer) ; sh:path focal-prop:maximum ] ]",
               "shaclFile": "_sources/transferability/envelopeConstraint/shapes.shacl",
               "isError": true,
               "severity": "error",
-              "message": "Violation (sh:OrConstraintComponent):\n  Source shape: focal-shape:VariableRange\n  Focus node: _:Nf2a722fc31be4efca774e34a30a1b029\n  Value: _:Nf2a722fc31be4efca774e34a30a1b029\n  Message: Node [ <https://w3id.org/ogc/hosted/focal/transferability/properties/variableName> Literal(\"age\") ] must conform to one or more shapes in [ sh:property [ sh:minCount Literal(\"1\", datatype=xsd:integer) ; sh:path focal-prop:minimum ] ] , [ sh:property [ sh:minCount Literal(\"1\", datatype=xsd:integer) ; sh:path focal-prop:maximum ] ]"
+              "message": "Violation (sh:OrConstraintComponent):\n  Source shape: focal-shape:VariableRange\n  Focus node: _:Na0614f613fcc4de8b90094a525ab0f58\n  Value: _:Na0614f613fcc4de8b90094a525ab0f58\n  Message: Node [ <https://w3id.org/ogc/hosted/focal/transferability/properties/variableName> Literal(\"age\") ] must conform to one or more shapes in [ sh:property [ sh:minCount Literal(\"1\", datatype=xsd:integer) ; sh:path focal-prop:minimum ] ] , [ sh:property [ sh:minCount Literal(\"1\", datatype=xsd:integer) ; sh:path focal-prop:maximum ] ]"
             },
             {
               "shaclFile": "_sources/transferability/envelopeConstraint/shapes.shacl",
               "focusNodes": {
+                "focal-shape:VariableRange/sh:or/rdf:rest/rdf:first": {
+                  "nodes": []
+                },
+                "focal-shape:VariableRange": {
+                  "nodes": [
+                    "<file:///github/workspace/d>/focal-transf-prop:value/focal-transf-prop:variableRange"
+                  ]
+                },
+                "focal-shape:TemporalEnvelopeValue": {
+                  "nodes": [
+                    "<file:///github/workspace/d>"
+                  ]
+                },
+                "focal-shape:GridTypeIsAConcept": {
+                  "nodes": [
+                    "<file:///github/workspace/d>/focal-transf-prop:value"
+                  ]
+                },
+                "focal-shape:GridStructureEnvelopeValue": {
+                  "nodes": [
+                    "<file:///github/workspace/d>"
+                  ]
+                },
+                "focal-shape:EnvelopeConstraint": {
+                  "nodes": [
+                    "<file:///github/workspace/d>"
+                  ]
+                },
                 "focal-shape:NonGeometricEnvelopeValue": {
                   "nodes": [
                     "<file:///github/workspace/d>"
@@ -268,22 +296,9 @@
                     "<file:///github/workspace/d>/focal-transf-prop:value"
                   ]
                 },
-                "focal-shape:VariableRange/sh:or/rdf:rest/rdf:first": {
-                  "nodes": []
-                },
-                "focal-shape:TemporalEnvelopeValue": {
+                "focal-shape:SpatialEnvelopeValue": {
                   "nodes": [
                     "<file:///github/workspace/d>"
-                  ]
-                },
-                "focal-shape:EnvelopeConstraint": {
-                  "nodes": [
-                    "<file:///github/workspace/d>"
-                  ]
-                },
-                "focal-shape:VariableRange": {
-                  "nodes": [
-                    "<file:///github/workspace/d>/focal-transf-prop:value/focal-transf-prop:variableRange"
                   ]
                 },
                 "focal-shape:ScenarioMarkerIsAConcept": {
@@ -291,27 +306,12 @@
                     "<file:///github/workspace/d>/focal-transf-prop:value"
                   ]
                 },
-                "focal-shape:GridStructureEnvelopeValue": {
-                  "nodes": [
-                    "<file:///github/workspace/d>"
-                  ]
-                },
-                "focal-shape:GridTypeIsAConcept": {
-                  "nodes": [
-                    "<file:///github/workspace/d>/focal-transf-prop:value"
-                  ]
-                },
                 "focal-shape:VariableRange/sh:or/rdf:first": {
                   "nodes": []
-                },
-                "focal-shape:SpatialEnvelopeValue": {
-                  "nodes": [
-                    "<file:///github/workspace/d>"
-                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/envelopeConstraint/shapes.shacl:\n - Shape focal-shape:NonGeometricEnvelopeValue: <file:///github/workspace/d>\n - Shape focal-shape:AnalogyNamesItsReference: <file:///github/workspace/d>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:rest/rdf:first: *none*\n - Shape focal-shape:TemporalEnvelopeValue: <file:///github/workspace/d>\n - Shape focal-shape:EnvelopeConstraint: <file:///github/workspace/d>\n - Shape focal-shape:VariableRange: <file:///github/workspace/d>/focal-transf-prop:value/focal-transf-prop:variableRange\n - Shape focal-shape:ScenarioMarkerIsAConcept: <file:///github/workspace/d>/focal-transf-prop:value\n - Shape focal-shape:GridStructureEnvelopeValue: <file:///github/workspace/d>\n - Shape focal-shape:GridTypeIsAConcept: <file:///github/workspace/d>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:first: *none*\n - Shape focal-shape:SpatialEnvelopeValue: <file:///github/workspace/d>\n"
+              "message": "Focus nodes for _sources/transferability/envelopeConstraint/shapes.shacl:\n - Shape focal-shape:VariableRange/sh:or/rdf:rest/rdf:first: *none*\n - Shape focal-shape:VariableRange: <file:///github/workspace/d>/focal-transf-prop:value/focal-transf-prop:variableRange\n - Shape focal-shape:TemporalEnvelopeValue: <file:///github/workspace/d>\n - Shape focal-shape:GridTypeIsAConcept: <file:///github/workspace/d>/focal-transf-prop:value\n - Shape focal-shape:GridStructureEnvelopeValue: <file:///github/workspace/d>\n - Shape focal-shape:EnvelopeConstraint: <file:///github/workspace/d>\n - Shape focal-shape:NonGeometricEnvelopeValue: <file:///github/workspace/d>\n - Shape focal-shape:AnalogyNamesItsReference: <file:///github/workspace/d>/focal-transf-prop:value\n - Shape focal-shape:SpatialEnvelopeValue: <file:///github/workspace/d>\n - Shape focal-shape:ScenarioMarkerIsAConcept: <file:///github/workspace/d>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:first: *none*\n"
             }
           ]
         }
@@ -389,6 +389,32 @@
             {
               "shaclFile": "_sources/transferability/envelopeConstraint/shapes.shacl",
               "focusNodes": {
+                "focal-shape:VariableRange/sh:or/rdf:rest/rdf:first": {
+                  "nodes": []
+                },
+                "focal-shape:VariableRange": {
+                  "nodes": []
+                },
+                "focal-shape:TemporalEnvelopeValue": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/czech-plots>"
+                  ]
+                },
+                "focal-shape:GridTypeIsAConcept": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/czech-plots>/focal-transf-prop:value"
+                  ]
+                },
+                "focal-shape:GridStructureEnvelopeValue": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/czech-plots>"
+                  ]
+                },
+                "focal-shape:EnvelopeConstraint": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/czech-plots>"
+                  ]
+                },
                 "focal-shape:NonGeometricEnvelopeValue": {
                   "nodes": [
                     "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/czech-plots>"
@@ -399,48 +425,22 @@
                     "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/czech-plots>/focal-transf-prop:value"
                   ]
                 },
-                "focal-shape:VariableRange/sh:or/rdf:rest/rdf:first": {
-                  "nodes": []
-                },
-                "focal-shape:TemporalEnvelopeValue": {
+                "focal-shape:SpatialEnvelopeValue": {
                   "nodes": [
                     "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/czech-plots>"
                   ]
-                },
-                "focal-shape:EnvelopeConstraint": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/czech-plots>"
-                  ]
-                },
-                "focal-shape:VariableRange": {
-                  "nodes": []
                 },
                 "focal-shape:ScenarioMarkerIsAConcept": {
                   "nodes": [
                     "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/czech-plots>/focal-transf-prop:value"
                   ]
                 },
-                "focal-shape:GridStructureEnvelopeValue": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/czech-plots>"
-                  ]
-                },
-                "focal-shape:GridTypeIsAConcept": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/czech-plots>/focal-transf-prop:value"
-                  ]
-                },
                 "focal-shape:VariableRange/sh:or/rdf:first": {
                   "nodes": []
-                },
-                "focal-shape:SpatialEnvelopeValue": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/czech-plots>"
-                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/envelopeConstraint/shapes.shacl:\n - Shape focal-shape:NonGeometricEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/czech-plots>\n - Shape focal-shape:AnalogyNamesItsReference: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/czech-plots>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:rest/rdf:first: *none*\n - Shape focal-shape:TemporalEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/czech-plots>\n - Shape focal-shape:EnvelopeConstraint: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/czech-plots>\n - Shape focal-shape:VariableRange: *none*\n - Shape focal-shape:ScenarioMarkerIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/czech-plots>/focal-transf-prop:value\n - Shape focal-shape:GridStructureEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/czech-plots>\n - Shape focal-shape:GridTypeIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/czech-plots>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:first: *none*\n - Shape focal-shape:SpatialEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/czech-plots>\n"
+              "message": "Focus nodes for _sources/transferability/envelopeConstraint/shapes.shacl:\n - Shape focal-shape:VariableRange/sh:or/rdf:rest/rdf:first: *none*\n - Shape focal-shape:VariableRange: *none*\n - Shape focal-shape:TemporalEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/czech-plots>\n - Shape focal-shape:GridTypeIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/czech-plots>/focal-transf-prop:value\n - Shape focal-shape:GridStructureEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/czech-plots>\n - Shape focal-shape:EnvelopeConstraint: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/czech-plots>\n - Shape focal-shape:NonGeometricEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/czech-plots>\n - Shape focal-shape:AnalogyNamesItsReference: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/czech-plots>/focal-transf-prop:value\n - Shape focal-shape:SpatialEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/czech-plots>\n - Shape focal-shape:ScenarioMarkerIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/czech-plots>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:first: *none*\n"
             }
           ]
         }
@@ -518,6 +518,32 @@
             {
               "shaclFile": "_sources/transferability/envelopeConstraint/shapes.shacl",
               "focusNodes": {
+                "focal-shape:VariableRange/sh:or/rdf:rest/rdf:first": {
+                  "nodes": []
+                },
+                "focal-shape:VariableRange": {
+                  "nodes": []
+                },
+                "focal-shape:TemporalEnvelopeValue": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/prague-point>"
+                  ]
+                },
+                "focal-shape:GridTypeIsAConcept": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/prague-point>/focal-transf-prop:value"
+                  ]
+                },
+                "focal-shape:GridStructureEnvelopeValue": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/prague-point>"
+                  ]
+                },
+                "focal-shape:EnvelopeConstraint": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/prague-point>"
+                  ]
+                },
                 "focal-shape:NonGeometricEnvelopeValue": {
                   "nodes": [
                     "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/prague-point>"
@@ -528,48 +554,22 @@
                     "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/prague-point>/focal-transf-prop:value"
                   ]
                 },
-                "focal-shape:VariableRange/sh:or/rdf:rest/rdf:first": {
-                  "nodes": []
-                },
-                "focal-shape:TemporalEnvelopeValue": {
+                "focal-shape:SpatialEnvelopeValue": {
                   "nodes": [
                     "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/prague-point>"
                   ]
-                },
-                "focal-shape:EnvelopeConstraint": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/prague-point>"
-                  ]
-                },
-                "focal-shape:VariableRange": {
-                  "nodes": []
                 },
                 "focal-shape:ScenarioMarkerIsAConcept": {
                   "nodes": [
                     "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/prague-point>/focal-transf-prop:value"
                   ]
                 },
-                "focal-shape:GridStructureEnvelopeValue": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/prague-point>"
-                  ]
-                },
-                "focal-shape:GridTypeIsAConcept": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/prague-point>/focal-transf-prop:value"
-                  ]
-                },
                 "focal-shape:VariableRange/sh:or/rdf:first": {
                   "nodes": []
-                },
-                "focal-shape:SpatialEnvelopeValue": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/prague-point>"
-                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/envelopeConstraint/shapes.shacl:\n - Shape focal-shape:NonGeometricEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/prague-point>\n - Shape focal-shape:AnalogyNamesItsReference: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/prague-point>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:rest/rdf:first: *none*\n - Shape focal-shape:TemporalEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/prague-point>\n - Shape focal-shape:EnvelopeConstraint: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/prague-point>\n - Shape focal-shape:VariableRange: *none*\n - Shape focal-shape:ScenarioMarkerIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/prague-point>/focal-transf-prop:value\n - Shape focal-shape:GridStructureEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/prague-point>\n - Shape focal-shape:GridTypeIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/prague-point>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:first: *none*\n - Shape focal-shape:SpatialEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/prague-point>\n"
+              "message": "Focus nodes for _sources/transferability/envelopeConstraint/shapes.shacl:\n - Shape focal-shape:VariableRange/sh:or/rdf:rest/rdf:first: *none*\n - Shape focal-shape:VariableRange: *none*\n - Shape focal-shape:TemporalEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/prague-point>\n - Shape focal-shape:GridTypeIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/prague-point>/focal-transf-prop:value\n - Shape focal-shape:GridStructureEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/prague-point>\n - Shape focal-shape:EnvelopeConstraint: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/prague-point>\n - Shape focal-shape:NonGeometricEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/prague-point>\n - Shape focal-shape:AnalogyNamesItsReference: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/prague-point>/focal-transf-prop:value\n - Shape focal-shape:SpatialEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/prague-point>\n - Shape focal-shape:ScenarioMarkerIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/prague-point>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:first: *none*\n"
             }
           ]
         }
@@ -647,6 +647,32 @@
             {
               "shaclFile": "_sources/transferability/envelopeConstraint/shapes.shacl",
               "focusNodes": {
+                "focal-shape:VariableRange/sh:or/rdf:rest/rdf:first": {
+                  "nodes": []
+                },
+                "focal-shape:VariableRange": {
+                  "nodes": []
+                },
+                "focal-shape:TemporalEnvelopeValue": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/epochs>"
+                  ]
+                },
+                "focal-shape:GridTypeIsAConcept": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/epochs>/focal-transf-prop:value"
+                  ]
+                },
+                "focal-shape:GridStructureEnvelopeValue": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/epochs>"
+                  ]
+                },
+                "focal-shape:EnvelopeConstraint": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/epochs>"
+                  ]
+                },
                 "focal-shape:NonGeometricEnvelopeValue": {
                   "nodes": [
                     "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/epochs>"
@@ -657,48 +683,22 @@
                     "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/epochs>/focal-transf-prop:value"
                   ]
                 },
-                "focal-shape:VariableRange/sh:or/rdf:rest/rdf:first": {
-                  "nodes": []
-                },
-                "focal-shape:TemporalEnvelopeValue": {
+                "focal-shape:SpatialEnvelopeValue": {
                   "nodes": [
                     "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/epochs>"
                   ]
-                },
-                "focal-shape:EnvelopeConstraint": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/epochs>"
-                  ]
-                },
-                "focal-shape:VariableRange": {
-                  "nodes": []
                 },
                 "focal-shape:ScenarioMarkerIsAConcept": {
                   "nodes": [
                     "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/epochs>/focal-transf-prop:value"
                   ]
                 },
-                "focal-shape:GridStructureEnvelopeValue": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/epochs>"
-                  ]
-                },
-                "focal-shape:GridTypeIsAConcept": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/epochs>/focal-transf-prop:value"
-                  ]
-                },
                 "focal-shape:VariableRange/sh:or/rdf:first": {
                   "nodes": []
-                },
-                "focal-shape:SpatialEnvelopeValue": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/epochs>"
-                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/envelopeConstraint/shapes.shacl:\n - Shape focal-shape:NonGeometricEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/epochs>\n - Shape focal-shape:AnalogyNamesItsReference: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/epochs>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:rest/rdf:first: *none*\n - Shape focal-shape:TemporalEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/epochs>\n - Shape focal-shape:EnvelopeConstraint: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/epochs>\n - Shape focal-shape:VariableRange: *none*\n - Shape focal-shape:ScenarioMarkerIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/epochs>/focal-transf-prop:value\n - Shape focal-shape:GridStructureEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/epochs>\n - Shape focal-shape:GridTypeIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/epochs>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:first: *none*\n - Shape focal-shape:SpatialEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/epochs>\n"
+              "message": "Focus nodes for _sources/transferability/envelopeConstraint/shapes.shacl:\n - Shape focal-shape:VariableRange/sh:or/rdf:rest/rdf:first: *none*\n - Shape focal-shape:VariableRange: *none*\n - Shape focal-shape:TemporalEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/epochs>\n - Shape focal-shape:GridTypeIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/epochs>/focal-transf-prop:value\n - Shape focal-shape:GridStructureEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/epochs>\n - Shape focal-shape:EnvelopeConstraint: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/epochs>\n - Shape focal-shape:NonGeometricEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/epochs>\n - Shape focal-shape:AnalogyNamesItsReference: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/epochs>/focal-transf-prop:value\n - Shape focal-shape:SpatialEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/epochs>\n - Shape focal-shape:ScenarioMarkerIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/epochs>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:first: *none*\n"
             }
           ]
         }
@@ -776,6 +776,32 @@
             {
               "shaclFile": "_sources/transferability/envelopeConstraint/shapes.shacl",
               "focusNodes": {
+                "focal-shape:VariableRange/sh:or/rdf:rest/rdf:first": {
+                  "nodes": []
+                },
+                "focal-shape:VariableRange": {
+                  "nodes": []
+                },
+                "focal-shape:TemporalEnvelopeValue": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/gwl-15>"
+                  ]
+                },
+                "focal-shape:GridTypeIsAConcept": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/gwl-15>/focal-transf-prop:value"
+                  ]
+                },
+                "focal-shape:GridStructureEnvelopeValue": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/gwl-15>"
+                  ]
+                },
+                "focal-shape:EnvelopeConstraint": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/gwl-15>"
+                  ]
+                },
                 "focal-shape:NonGeometricEnvelopeValue": {
                   "nodes": [
                     "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/gwl-15>"
@@ -786,48 +812,22 @@
                     "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/gwl-15>/focal-transf-prop:value"
                   ]
                 },
-                "focal-shape:VariableRange/sh:or/rdf:rest/rdf:first": {
-                  "nodes": []
-                },
-                "focal-shape:TemporalEnvelopeValue": {
+                "focal-shape:SpatialEnvelopeValue": {
                   "nodes": [
                     "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/gwl-15>"
                   ]
-                },
-                "focal-shape:EnvelopeConstraint": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/gwl-15>"
-                  ]
-                },
-                "focal-shape:VariableRange": {
-                  "nodes": []
                 },
                 "focal-shape:ScenarioMarkerIsAConcept": {
                   "nodes": [
                     "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/gwl-15>/focal-transf-prop:value"
                   ]
                 },
-                "focal-shape:GridStructureEnvelopeValue": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/gwl-15>"
-                  ]
-                },
-                "focal-shape:GridTypeIsAConcept": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/gwl-15>/focal-transf-prop:value"
-                  ]
-                },
                 "focal-shape:VariableRange/sh:or/rdf:first": {
                   "nodes": []
-                },
-                "focal-shape:SpatialEnvelopeValue": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/gwl-15>"
-                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/envelopeConstraint/shapes.shacl:\n - Shape focal-shape:NonGeometricEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/gwl-15>\n - Shape focal-shape:AnalogyNamesItsReference: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/gwl-15>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:rest/rdf:first: *none*\n - Shape focal-shape:TemporalEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/gwl-15>\n - Shape focal-shape:EnvelopeConstraint: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/gwl-15>\n - Shape focal-shape:VariableRange: *none*\n - Shape focal-shape:ScenarioMarkerIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/gwl-15>/focal-transf-prop:value\n - Shape focal-shape:GridStructureEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/gwl-15>\n - Shape focal-shape:GridTypeIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/gwl-15>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:first: *none*\n - Shape focal-shape:SpatialEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/gwl-15>\n"
+              "message": "Focus nodes for _sources/transferability/envelopeConstraint/shapes.shacl:\n - Shape focal-shape:VariableRange/sh:or/rdf:rest/rdf:first: *none*\n - Shape focal-shape:VariableRange: *none*\n - Shape focal-shape:TemporalEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/gwl-15>\n - Shape focal-shape:GridTypeIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/gwl-15>/focal-transf-prop:value\n - Shape focal-shape:GridStructureEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/gwl-15>\n - Shape focal-shape:EnvelopeConstraint: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/gwl-15>\n - Shape focal-shape:NonGeometricEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/gwl-15>\n - Shape focal-shape:AnalogyNamesItsReference: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/gwl-15>/focal-transf-prop:value\n - Shape focal-shape:SpatialEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/gwl-15>\n - Shape focal-shape:ScenarioMarkerIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/gwl-15>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:first: *none*\n"
             }
           ]
         }
@@ -905,6 +905,32 @@
             {
               "shaclFile": "_sources/transferability/envelopeConstraint/shapes.shacl",
               "focusNodes": {
+                "focal-shape:VariableRange/sh:or/rdf:rest/rdf:first": {
+                  "nodes": []
+                },
+                "focal-shape:VariableRange": {
+                  "nodes": []
+                },
+                "focal-shape:TemporalEnvelopeValue": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/ecological-range>"
+                  ]
+                },
+                "focal-shape:GridTypeIsAConcept": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/ecological-range>/focal-transf-prop:value"
+                  ]
+                },
+                "focal-shape:GridStructureEnvelopeValue": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/ecological-range>"
+                  ]
+                },
+                "focal-shape:EnvelopeConstraint": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/ecological-range>"
+                  ]
+                },
                 "focal-shape:NonGeometricEnvelopeValue": {
                   "nodes": [
                     "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/ecological-range>"
@@ -915,48 +941,22 @@
                     "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/ecological-range>/focal-transf-prop:value"
                   ]
                 },
-                "focal-shape:VariableRange/sh:or/rdf:rest/rdf:first": {
-                  "nodes": []
-                },
-                "focal-shape:TemporalEnvelopeValue": {
+                "focal-shape:SpatialEnvelopeValue": {
                   "nodes": [
                     "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/ecological-range>"
                   ]
-                },
-                "focal-shape:EnvelopeConstraint": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/ecological-range>"
-                  ]
-                },
-                "focal-shape:VariableRange": {
-                  "nodes": []
                 },
                 "focal-shape:ScenarioMarkerIsAConcept": {
                   "nodes": [
                     "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/ecological-range>/focal-transf-prop:value"
                   ]
                 },
-                "focal-shape:GridStructureEnvelopeValue": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/ecological-range>"
-                  ]
-                },
-                "focal-shape:GridTypeIsAConcept": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/ecological-range>/focal-transf-prop:value"
-                  ]
-                },
                 "focal-shape:VariableRange/sh:or/rdf:first": {
                   "nodes": []
-                },
-                "focal-shape:SpatialEnvelopeValue": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/ecological-range>"
-                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/envelopeConstraint/shapes.shacl:\n - Shape focal-shape:NonGeometricEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/ecological-range>\n - Shape focal-shape:AnalogyNamesItsReference: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/ecological-range>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:rest/rdf:first: *none*\n - Shape focal-shape:TemporalEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/ecological-range>\n - Shape focal-shape:EnvelopeConstraint: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/ecological-range>\n - Shape focal-shape:VariableRange: *none*\n - Shape focal-shape:ScenarioMarkerIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/ecological-range>/focal-transf-prop:value\n - Shape focal-shape:GridStructureEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/ecological-range>\n - Shape focal-shape:GridTypeIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/ecological-range>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:first: *none*\n - Shape focal-shape:SpatialEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/ecological-range>\n"
+              "message": "Focus nodes for _sources/transferability/envelopeConstraint/shapes.shacl:\n - Shape focal-shape:VariableRange/sh:or/rdf:rest/rdf:first: *none*\n - Shape focal-shape:VariableRange: *none*\n - Shape focal-shape:TemporalEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/ecological-range>\n - Shape focal-shape:GridTypeIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/ecological-range>/focal-transf-prop:value\n - Shape focal-shape:GridStructureEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/ecological-range>\n - Shape focal-shape:EnvelopeConstraint: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/ecological-range>\n - Shape focal-shape:NonGeometricEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/ecological-range>\n - Shape focal-shape:AnalogyNamesItsReference: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/ecological-range>/focal-transf-prop:value\n - Shape focal-shape:SpatialEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/ecological-range>\n - Shape focal-shape:ScenarioMarkerIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/ecological-range>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:first: *none*\n"
             }
           ]
         }
@@ -1034,6 +1034,32 @@
             {
               "shaclFile": "_sources/transferability/envelopeConstraint/shapes.shacl",
               "focusNodes": {
+                "focal-shape:VariableRange/sh:or/rdf:rest/rdf:first": {
+                  "nodes": []
+                },
+                "focal-shape:VariableRange": {
+                  "nodes": []
+                },
+                "focal-shape:TemporalEnvelopeValue": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/eur11-grid>"
+                  ]
+                },
+                "focal-shape:GridTypeIsAConcept": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/eur11-grid>/focal-transf-prop:value"
+                  ]
+                },
+                "focal-shape:GridStructureEnvelopeValue": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/eur11-grid>"
+                  ]
+                },
+                "focal-shape:EnvelopeConstraint": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/eur11-grid>"
+                  ]
+                },
                 "focal-shape:NonGeometricEnvelopeValue": {
                   "nodes": [
                     "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/eur11-grid>"
@@ -1044,48 +1070,22 @@
                     "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/eur11-grid>/focal-transf-prop:value"
                   ]
                 },
-                "focal-shape:VariableRange/sh:or/rdf:rest/rdf:first": {
-                  "nodes": []
-                },
-                "focal-shape:TemporalEnvelopeValue": {
+                "focal-shape:SpatialEnvelopeValue": {
                   "nodes": [
                     "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/eur11-grid>"
                   ]
-                },
-                "focal-shape:EnvelopeConstraint": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/eur11-grid>"
-                  ]
-                },
-                "focal-shape:VariableRange": {
-                  "nodes": []
                 },
                 "focal-shape:ScenarioMarkerIsAConcept": {
                   "nodes": [
                     "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/eur11-grid>/focal-transf-prop:value"
                   ]
                 },
-                "focal-shape:GridStructureEnvelopeValue": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/eur11-grid>"
-                  ]
-                },
-                "focal-shape:GridTypeIsAConcept": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/eur11-grid>/focal-transf-prop:value"
-                  ]
-                },
                 "focal-shape:VariableRange/sh:or/rdf:first": {
                   "nodes": []
-                },
-                "focal-shape:SpatialEnvelopeValue": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/eur11-grid>"
-                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/envelopeConstraint/shapes.shacl:\n - Shape focal-shape:NonGeometricEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/eur11-grid>\n - Shape focal-shape:AnalogyNamesItsReference: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/eur11-grid>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:rest/rdf:first: *none*\n - Shape focal-shape:TemporalEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/eur11-grid>\n - Shape focal-shape:EnvelopeConstraint: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/eur11-grid>\n - Shape focal-shape:VariableRange: *none*\n - Shape focal-shape:ScenarioMarkerIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/eur11-grid>/focal-transf-prop:value\n - Shape focal-shape:GridStructureEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/eur11-grid>\n - Shape focal-shape:GridTypeIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/eur11-grid>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:first: *none*\n - Shape focal-shape:SpatialEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/eur11-grid>\n"
+              "message": "Focus nodes for _sources/transferability/envelopeConstraint/shapes.shacl:\n - Shape focal-shape:VariableRange/sh:or/rdf:rest/rdf:first: *none*\n - Shape focal-shape:VariableRange: *none*\n - Shape focal-shape:TemporalEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/eur11-grid>\n - Shape focal-shape:GridTypeIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/eur11-grid>/focal-transf-prop:value\n - Shape focal-shape:GridStructureEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/eur11-grid>\n - Shape focal-shape:EnvelopeConstraint: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/eur11-grid>\n - Shape focal-shape:NonGeometricEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/eur11-grid>\n - Shape focal-shape:AnalogyNamesItsReference: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/eur11-grid>/focal-transf-prop:value\n - Shape focal-shape:SpatialEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/eur11-grid>\n - Shape focal-shape:ScenarioMarkerIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/eur11-grid>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:first: *none*\n"
             }
           ]
         }
@@ -1163,6 +1163,32 @@
             {
               "shaclFile": "_sources/transferability/envelopeConstraint/shapes.shacl",
               "focusNodes": {
+                "focal-shape:VariableRange/sh:or/rdf:rest/rdf:first": {
+                  "nodes": []
+                },
+                "focal-shape:VariableRange": {
+                  "nodes": []
+                },
+                "focal-shape:TemporalEnvelopeValue": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/extents/euro-cordex-eur11>"
+                  ]
+                },
+                "focal-shape:GridTypeIsAConcept": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/extents/euro-cordex-eur11>/focal-transf-prop:value"
+                  ]
+                },
+                "focal-shape:GridStructureEnvelopeValue": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/extents/euro-cordex-eur11>"
+                  ]
+                },
+                "focal-shape:EnvelopeConstraint": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/extents/euro-cordex-eur11>"
+                  ]
+                },
                 "focal-shape:NonGeometricEnvelopeValue": {
                   "nodes": [
                     "<https://w3id.org/ogc/hosted/focal/transferability/extents/euro-cordex-eur11>"
@@ -1173,48 +1199,22 @@
                     "<https://w3id.org/ogc/hosted/focal/transferability/extents/euro-cordex-eur11>/focal-transf-prop:value"
                   ]
                 },
-                "focal-shape:VariableRange/sh:or/rdf:rest/rdf:first": {
-                  "nodes": []
-                },
-                "focal-shape:TemporalEnvelopeValue": {
+                "focal-shape:SpatialEnvelopeValue": {
                   "nodes": [
                     "<https://w3id.org/ogc/hosted/focal/transferability/extents/euro-cordex-eur11>"
                   ]
-                },
-                "focal-shape:EnvelopeConstraint": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/extents/euro-cordex-eur11>"
-                  ]
-                },
-                "focal-shape:VariableRange": {
-                  "nodes": []
                 },
                 "focal-shape:ScenarioMarkerIsAConcept": {
                   "nodes": [
                     "<https://w3id.org/ogc/hosted/focal/transferability/extents/euro-cordex-eur11>/focal-transf-prop:value"
                   ]
                 },
-                "focal-shape:GridStructureEnvelopeValue": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/extents/euro-cordex-eur11>"
-                  ]
-                },
-                "focal-shape:GridTypeIsAConcept": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/extents/euro-cordex-eur11>/focal-transf-prop:value"
-                  ]
-                },
                 "focal-shape:VariableRange/sh:or/rdf:first": {
                   "nodes": []
-                },
-                "focal-shape:SpatialEnvelopeValue": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/extents/euro-cordex-eur11>"
-                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/envelopeConstraint/shapes.shacl:\n - Shape focal-shape:NonGeometricEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/extents/euro-cordex-eur11>\n - Shape focal-shape:AnalogyNamesItsReference: <https://w3id.org/ogc/hosted/focal/transferability/extents/euro-cordex-eur11>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:rest/rdf:first: *none*\n - Shape focal-shape:TemporalEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/extents/euro-cordex-eur11>\n - Shape focal-shape:EnvelopeConstraint: <https://w3id.org/ogc/hosted/focal/transferability/extents/euro-cordex-eur11>\n - Shape focal-shape:VariableRange: *none*\n - Shape focal-shape:ScenarioMarkerIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/extents/euro-cordex-eur11>/focal-transf-prop:value\n - Shape focal-shape:GridStructureEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/extents/euro-cordex-eur11>\n - Shape focal-shape:GridTypeIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/extents/euro-cordex-eur11>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:first: *none*\n - Shape focal-shape:SpatialEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/extents/euro-cordex-eur11>\n"
+              "message": "Focus nodes for _sources/transferability/envelopeConstraint/shapes.shacl:\n - Shape focal-shape:VariableRange/sh:or/rdf:rest/rdf:first: *none*\n - Shape focal-shape:VariableRange: *none*\n - Shape focal-shape:TemporalEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/extents/euro-cordex-eur11>\n - Shape focal-shape:GridTypeIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/extents/euro-cordex-eur11>/focal-transf-prop:value\n - Shape focal-shape:GridStructureEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/extents/euro-cordex-eur11>\n - Shape focal-shape:EnvelopeConstraint: <https://w3id.org/ogc/hosted/focal/transferability/extents/euro-cordex-eur11>\n - Shape focal-shape:NonGeometricEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/extents/euro-cordex-eur11>\n - Shape focal-shape:AnalogyNamesItsReference: <https://w3id.org/ogc/hosted/focal/transferability/extents/euro-cordex-eur11>/focal-transf-prop:value\n - Shape focal-shape:SpatialEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/extents/euro-cordex-eur11>\n - Shape focal-shape:ScenarioMarkerIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/extents/euro-cordex-eur11>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:first: *none*\n"
             }
           ]
         }
@@ -1292,6 +1292,35 @@
             {
               "shaclFile": "_sources/transferability/envelopeConstraint/shapes.shacl",
               "focusNodes": {
+                "focal-shape:VariableRange/sh:or/rdf:rest/rdf:first": {
+                  "nodes": []
+                },
+                "focal-shape:VariableRange": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>/focal-transf-prop:value/focal-transf-prop:variableRange",
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>/focal-transf-prop:value/focal-transf-prop:variableRange"
+                  ]
+                },
+                "focal-shape:TemporalEnvelopeValue": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>"
+                  ]
+                },
+                "focal-shape:GridTypeIsAConcept": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>/focal-transf-prop:value"
+                  ]
+                },
+                "focal-shape:GridStructureEnvelopeValue": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>"
+                  ]
+                },
+                "focal-shape:EnvelopeConstraint": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>"
+                  ]
+                },
                 "focal-shape:NonGeometricEnvelopeValue": {
                   "nodes": [
                     "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>"
@@ -1302,23 +1331,9 @@
                     "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>/focal-transf-prop:value"
                   ]
                 },
-                "focal-shape:VariableRange/sh:or/rdf:rest/rdf:first": {
-                  "nodes": []
-                },
-                "focal-shape:TemporalEnvelopeValue": {
+                "focal-shape:SpatialEnvelopeValue": {
                   "nodes": [
                     "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>"
-                  ]
-                },
-                "focal-shape:EnvelopeConstraint": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>"
-                  ]
-                },
-                "focal-shape:VariableRange": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>/focal-transf-prop:value/focal-transf-prop:variableRange",
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>/focal-transf-prop:value/focal-transf-prop:variableRange"
                   ]
                 },
                 "focal-shape:ScenarioMarkerIsAConcept": {
@@ -1326,27 +1341,12 @@
                     "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>/focal-transf-prop:value"
                   ]
                 },
-                "focal-shape:GridStructureEnvelopeValue": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>"
-                  ]
-                },
-                "focal-shape:GridTypeIsAConcept": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>/focal-transf-prop:value"
-                  ]
-                },
                 "focal-shape:VariableRange/sh:or/rdf:first": {
                   "nodes": []
-                },
-                "focal-shape:SpatialEnvelopeValue": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>"
-                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/envelopeConstraint/shapes.shacl:\n - Shape focal-shape:NonGeometricEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>\n - Shape focal-shape:AnalogyNamesItsReference: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:rest/rdf:first: *none*\n - Shape focal-shape:TemporalEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>\n - Shape focal-shape:EnvelopeConstraint: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>\n - Shape focal-shape:VariableRange: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>/focal-transf-prop:value/focal-transf-prop:variableRange,<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>/focal-transf-prop:value/focal-transf-prop:variableRange\n - Shape focal-shape:ScenarioMarkerIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>/focal-transf-prop:value\n - Shape focal-shape:GridStructureEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>\n - Shape focal-shape:GridTypeIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:first: *none*\n - Shape focal-shape:SpatialEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>\n"
+              "message": "Focus nodes for _sources/transferability/envelopeConstraint/shapes.shacl:\n - Shape focal-shape:VariableRange/sh:or/rdf:rest/rdf:first: *none*\n - Shape focal-shape:VariableRange: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>/focal-transf-prop:value/focal-transf-prop:variableRange,<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>/focal-transf-prop:value/focal-transf-prop:variableRange\n - Shape focal-shape:TemporalEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>\n - Shape focal-shape:GridTypeIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>/focal-transf-prop:value\n - Shape focal-shape:GridStructureEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>\n - Shape focal-shape:EnvelopeConstraint: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>\n - Shape focal-shape:NonGeometricEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>\n - Shape focal-shape:AnalogyNamesItsReference: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>/focal-transf-prop:value\n - Shape focal-shape:SpatialEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>\n - Shape focal-shape:ScenarioMarkerIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/training-domain>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:first: *none*\n"
             }
           ]
         }
@@ -1424,6 +1424,32 @@
             {
               "shaclFile": "_sources/transferability/envelopeConstraint/shapes.shacl",
               "focusNodes": {
+                "focal-shape:VariableRange/sh:or/rdf:rest/rdf:first": {
+                  "nodes": []
+                },
+                "focal-shape:VariableRange": {
+                  "nodes": []
+                },
+                "focal-shape:TemporalEnvelopeValue": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/trained-species>"
+                  ]
+                },
+                "focal-shape:GridTypeIsAConcept": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/trained-species>/focal-transf-prop:value"
+                  ]
+                },
+                "focal-shape:GridStructureEnvelopeValue": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/trained-species>"
+                  ]
+                },
+                "focal-shape:EnvelopeConstraint": {
+                  "nodes": [
+                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/trained-species>"
+                  ]
+                },
                 "focal-shape:NonGeometricEnvelopeValue": {
                   "nodes": [
                     "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/trained-species>"
@@ -1434,48 +1460,22 @@
                     "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/trained-species>/focal-transf-prop:value"
                   ]
                 },
-                "focal-shape:VariableRange/sh:or/rdf:rest/rdf:first": {
-                  "nodes": []
-                },
-                "focal-shape:TemporalEnvelopeValue": {
+                "focal-shape:SpatialEnvelopeValue": {
                   "nodes": [
                     "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/trained-species>"
                   ]
-                },
-                "focal-shape:EnvelopeConstraint": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/trained-species>"
-                  ]
-                },
-                "focal-shape:VariableRange": {
-                  "nodes": []
                 },
                 "focal-shape:ScenarioMarkerIsAConcept": {
                   "nodes": [
                     "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/trained-species>/focal-transf-prop:value"
                   ]
                 },
-                "focal-shape:GridStructureEnvelopeValue": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/trained-species>"
-                  ]
-                },
-                "focal-shape:GridTypeIsAConcept": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/trained-species>/focal-transf-prop:value"
-                  ]
-                },
                 "focal-shape:VariableRange/sh:or/rdf:first": {
                   "nodes": []
-                },
-                "focal-shape:SpatialEnvelopeValue": {
-                  "nodes": [
-                    "<https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/trained-species>"
-                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/envelopeConstraint/shapes.shacl:\n - Shape focal-shape:NonGeometricEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/trained-species>\n - Shape focal-shape:AnalogyNamesItsReference: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/trained-species>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:rest/rdf:first: *none*\n - Shape focal-shape:TemporalEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/trained-species>\n - Shape focal-shape:EnvelopeConstraint: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/trained-species>\n - Shape focal-shape:VariableRange: *none*\n - Shape focal-shape:ScenarioMarkerIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/trained-species>/focal-transf-prop:value\n - Shape focal-shape:GridStructureEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/trained-species>\n - Shape focal-shape:GridTypeIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/trained-species>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:first: *none*\n - Shape focal-shape:SpatialEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/trained-species>\n"
+              "message": "Focus nodes for _sources/transferability/envelopeConstraint/shapes.shacl:\n - Shape focal-shape:VariableRange/sh:or/rdf:rest/rdf:first: *none*\n - Shape focal-shape:VariableRange: *none*\n - Shape focal-shape:TemporalEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/trained-species>\n - Shape focal-shape:GridTypeIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/trained-species>/focal-transf-prop:value\n - Shape focal-shape:GridStructureEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/trained-species>\n - Shape focal-shape:EnvelopeConstraint: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/trained-species>\n - Shape focal-shape:NonGeometricEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/trained-species>\n - Shape focal-shape:AnalogyNamesItsReference: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/trained-species>/focal-transf-prop:value\n - Shape focal-shape:SpatialEnvelopeValue: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/trained-species>\n - Shape focal-shape:ScenarioMarkerIsAConcept: <https://w3id.org/ogc/hosted/focal/transferability/examples/envelope-constraint/trained-species>/focal-transf-prop:value\n - Shape focal-shape:VariableRange/sh:or/rdf:first: *none*\n"
             }
           ]
         }

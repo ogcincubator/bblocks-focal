@@ -1,5 +1,5 @@
 Validation report for ogc.focal.transferability.transferabilityStatement - FOCAL Transferability Statement
-Generated 2026-11-30T11:58:27.595844+00:00
+Generated 2026-11-30T17:02:55.402942+00:00
 === Files ===
 Using example_2_1.json from examples
 JSON-LD context is present - uplifting
@@ -16,44 +16,44 @@ Using SHACL closure graph sources (declared closures, ontologies and RDF data re
  - /github/workspace/_sources/transferability/vocab/ontology.ttl
 Validation result for _sources/transferability/transferabilityStatement/shapes.shacl: no results
 Focus nodes for _sources/transferability/transferabilityStatement/shapes.shacl:
- - Shape focal-shape:NoConstraintsMeansNoConstraints: *none*
- - Shape focal-shape:ArtifactRefOnlyForInternalRoles: <https://w3id.org/ogc/hosted/focal/transferability/examples/transferability-statement/data-cube>
- - Shape focal-shape:TransferabilityStatement: _:N8320215082734fbebf10b938b5d951ec
- - Shape focal-shape:ArtifactIsGovernedByARule: _:N8320215082734fbebf10b938b5d951ec
- - Shape focal-shape:RuleCitesDeclaredConstraint: _:N8320215082734fbebf10b938b5d951ec
- - Shape focal-shape:NoTrainingMeansNoTrainedOn: *none*
+ - Shape focal-shape:RuleCitesDeclaredArtifact: _:N3098da259c9b4859a216411e47bed2dc
  - Shape focal-shape:ArtifactDependency: <https://w3id.org/ogc/hosted/focal/transferability/examples/transferability-statement/data-cube>
- - Shape focal-shape:RuleCitesDeclaredArtifact: _:N8320215082734fbebf10b938b5d951ec
+ - Shape focal-shape:ArtifactRefOnlyForInternalRoles: <https://w3id.org/ogc/hosted/focal/transferability/examples/transferability-statement/data-cube>
+ - Shape focal-shape:ArtifactIsGovernedByARule: _:N3098da259c9b4859a216411e47bed2dc
+ - Shape focal-shape:NoConstraintsMeansNoConstraints: *none*
+ - Shape focal-shape:NoTrainingMeansNoTrainedOn: *none*
+ - Shape focal-shape:RuleCitesDeclaredConstraint: _:N3098da259c9b4859a216411e47bed2dc
+ - Shape focal-shape:TransferabilityStatement: _:N3098da259c9b4859a216411e47bed2dc
 
 Validation result for _sources/transferability/acceptanceCriteria/shapes.shacl: no results
 Focus nodes for _sources/transferability/acceptanceCriteria/shapes.shacl:
- - Shape focal-shape:TemporalRequirement: *none*
+ - Shape focal-shape:AcceptanceCriteriaStatesACriterion: *none*
  - Shape focal-shape:AcceptanceCriteria: *none*
  - Shape focal-shape:VariableRequirement: *none*
- - Shape focal-shape:AcceptanceCriteriaStatesACriterion: *none*
+ - Shape focal-shape:TemporalRequirement: *none*
 
 Validation result for _sources/transferability/envelopeConstraint/shapes.shacl: no results
 Focus nodes for _sources/transferability/envelopeConstraint/shapes.shacl:
+ - Shape focal-shape:VariableRange: *none*
+ - Shape focal-shape:TemporalEnvelopeValue: *none*
+ - Shape focal-shape:GridTypeIsAConcept: *none*
+ - Shape focal-shape:GridStructureEnvelopeValue: *none*
+ - Shape focal-shape:EnvelopeConstraint: *none*
+ - Shape focal-shape:VariableRange/sh:or/rdf:rest/rdf:first: *none*
  - Shape focal-shape:NonGeometricEnvelopeValue: *none*
  - Shape focal-shape:AnalogyNamesItsReference: *none*
- - Shape focal-shape:TemporalEnvelopeValue: *none*
- - Shape focal-shape:EnvelopeConstraint: *none*
- - Shape focal-shape:VariableRange: *none*
- - Shape focal-shape:VariableRange/sh:or/rdf:rest/rdf:first: *none*
- - Shape focal-shape:VariableRange/sh:or/rdf:first: *none*
- - Shape focal-shape:ScenarioMarkerIsAConcept: *none*
- - Shape focal-shape:GridStructureEnvelopeValue: *none*
- - Shape focal-shape:GridTypeIsAConcept: *none*
  - Shape focal-shape:SpatialEnvelopeValue: *none*
+ - Shape focal-shape:ScenarioMarkerIsAConcept: *none*
+ - Shape focal-shape:VariableRange/sh:or/rdf:first: *none*
 
 Validation result for _sources/transferability/rule/shapes.shacl: no results
 Focus nodes for _sources/transferability/rule/shapes.shacl:
- - Shape focal-shape:RuleHasACondition: _:Ne015d51e2d554644b654b56f526f1f15
- - Shape focal-shape:TerminalActionNotAlongsideReuse: _:Ne015d51e2d554644b654b56f526f1f15
- - Shape focal-shape:TerminalActionNamesWhatItAffects: _:Ne015d51e2d554644b654b56f526f1f15
- - Shape focal-shape:OptionalRuleHasConsequence: *none*
- - Shape focal-shape:TransferabilityRule: _:Ne015d51e2d554644b654b56f526f1f15
+ - Shape focal-shape:TerminalActionNotAlongsideReuse: _:N5b1e87461e494edcbf9960182f7e6b6d
  - Shape focal-shape:EnvelopeCondition: *none*
+ - Shape focal-shape:TerminalActionNamesWhatItAffects: _:N5b1e87461e494edcbf9960182f7e6b6d
+ - Shape focal-shape:TransferabilityRule: _:N5b1e87461e494edcbf9960182f7e6b6d
+ - Shape focal-shape:RuleHasACondition: _:N5b1e87461e494edcbf9960182f7e6b6d
+ - Shape focal-shape:OptionalRuleHasConsequence: *none*
 
 === End SHACL ===
 
