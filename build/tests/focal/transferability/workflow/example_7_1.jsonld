@@ -1,0 +1,376 @@
+{
+  "@context": "https://ogcincubator.github.io/bblocks-focal/build/annotated/focal/transferability/workflow/context.jsonld",
+  "class": "Workflow",
+  "id": "",
+  "cwlVersion": "v1.2",
+  "label": "UP-WF3 \u2014 Urban blue-spot flood risk",
+  "requirements": {
+    "SoftwareRequirement": {
+      "packages": [
+        {
+          "package": "python",
+          "version": [
+            "3.10"
+          ]
+        },
+        {
+          "package": "xarray"
+        },
+        {
+          "package": "numpy"
+        },
+        {
+          "package": "pandas"
+        },
+        {
+          "package": "rasterio"
+        }
+      ]
+    },
+    "NetworkAccess": {
+      "networkAccess": true
+    }
+  },
+  "inputs": {
+    "precipitation": {
+      "type": "File"
+    },
+    "aoi_bbox": {
+      "type": "double[]",
+      "label": "Rectangular WGS84 bounding box: west, south, east, north"
+    },
+    "threshold_subdaily": {
+      "type": "File"
+    },
+    "threshold_daily": {
+      "type": "File"
+    },
+    "exposure_layers": {
+      "type": "File?"
+    },
+    "vulnerability_index": {
+      "type": "File?"
+    }
+  },
+  "steps": {
+    "accumulation": {
+      "run": "#accumulation.cwl",
+      "in": {
+        "precipitation": "precipitation"
+      },
+      "out": [
+        "accumulated_precipitation"
+      ]
+    },
+    "blue_spot_detection": {
+      "run": "#blue_spot_detection.cwl",
+      "in": {
+        "accumulated": "accumulation/accumulated_precipitation",
+        "threshold": "threshold_daily"
+      },
+      "out": [
+        "blue_spot_map"
+      ]
+    },
+    "exposure_overlay": {
+      "run": "#exposure_overlay.cwl",
+      "in": {
+        "blue_spots": "blue_spot_detection/blue_spot_map",
+        "exposure": "exposure_layers"
+      },
+      "out": [
+        "exposure_map"
+      ]
+    },
+    "vulnerability_overlay": {
+      "run": "#vulnerability_overlay.cwl",
+      "in": {
+        "blue_spots": "blue_spot_detection/blue_spot_map",
+        "vulnerability": "vulnerability_index"
+      },
+      "out": [
+        "vulnerability_map"
+      ]
+    }
+  },
+  "transferability": {
+    "trainingRequired": false,
+    "envelope": [
+      {
+        "id": "dwd-stations",
+        "role": "derived-from",
+        "dimension": "spatial",
+        "value": {
+          "asWKT": "MULTIPOLYGON (((8.57 47.78, 8.43 47.59, 7.57 47.61, 7.62 48.16, 8.13 48.97, 6.74 49.16, 6.34 49.45, 6.49 49.8, 6.11 50.09, 6.34 50.45, 5.86 51.03, 6.13 51.15, 6.2 51.45, 5.95 51.8, 6.74 51.91, 6.72 52.08, 7.02 52.27, 7 52.42, 6.69 52.53, 7.01 52.63, 7.18 52.97, 7.2 53.28, 7.05 53.38, 7.21 53.65, 8.01 53.69, 8.11 53.47, 8.33 53.61, 8.5 53.39, 8.62 53.88, 9.21 53.86, 9.59 53.6, 9.78 53.55, 9.31 53.86, 8.98 53.93, 8.91 54.26, 8.64 54.29, 8.96 54.54, 8.67 54.9, 9.62 54.86, 10.02 54.67, 9.87 54.47, 11.01 54.38, 11.01 54.18, 10.81 54.08, 10.92 54, 11.4 53.94, 12.58 54.47, 13.03 54.41, 13.45 54.14, 13.72 54.15, 13.87 53.85, 14.26 53.73, 14.41 53.2, 14.13 52.88, 14.62 52.53, 14.55 52.36, 14.75 52.08, 14.6 51.83, 14.72 51.52, 14.94 51.44, 14.96 51.1, 14.77 50.82, 14.32 51.04, 14.37 50.9, 12.94 50.41, 12.55 50.39, 12.28 50.18, 12.09 50.27, 12.51 49.9, 12.39 49.74, 12.63 49.46, 13.77 48.82, 13.79 48.59, 13.49 48.58, 13.37 48.36, 12.76 48.11, 13.05 47.66, 13.01 47.48, 12.21 47.72, 11.04 47.39, 10.44 47.55, 10.18 47.28, 9.97 47.51, 8.57 47.78)), ((13.36 54.25, 13.16 54.36, 13.18 54.54, 13.42 54.7, 13.71 54.38, 13.36 54.25)), ((13.93 53.88, 13.83 54.13, 14.04 54.03, 14.21 53.95, 13.93 53.88)), ((11.13 54.42, 11.01 54.47, 11.08 54.53, 11.28 54.42, 11.13 54.42)), ((8.41 55.06, 8.38 54.9, 8.63 54.89, 8.31 54.79, 8.41 55.06)), ((8.55 54.69, 8.4 54.71, 8.51 54.76, 8.55 54.69)))"
+        }
+      },
+      {
+        "id": "eobs-extent",
+        "role": "derived-from",
+        "dimension": "spatial",
+        "value": {
+          "asWKT": "POLYGON((-25 25,45 25,45 71.5,-25 71.5,-25 25))"
+        }
+      },
+      {
+        "id": "threshold-climate-regime",
+        "role": "valid-for",
+        "dimension": "climatic",
+        "value": "the German and European climate regime the pre-computed percentile thresholds were derived from"
+      },
+      {
+        "id": "eu-input-coverage",
+        "role": "can-run-on",
+        "dimension": "spatial",
+        "value": {
+          "asWKT": "MULTIPOLYGON (((-8.79 39.08, -9.48 38.8, -8.66 41.03, -9.18 43.17, -7.7 43.76, -1.99 43.35, -1.08 45.53, -0.83 45.38, -0.69 45.09, -0.55 45, -1.74 47.22, -4.72 48.54, -1.38 48.65, -1.86 49.68, 0.42 49.45, 1.77 50.94, 4.23 51.39, 3.45 51.54, 4.27 51.47, 5.53 53.27, 9.78 53.55, 8.13 55.6, 8.16 56.61, 9.2 56.7, 8.27 56.75, 8.62 57.11, 10.61 57.74, 10.28 56.62, 10.89 56.36, 9.45 55.04, 10.92 54, 12.58 54.47, 13.72 54.15, 13.95 53.8, 14.58 53.64, 13.83 54.13, 18.09 54.84, 22.73 54.35, 22.57 55.06, 21.2 55.34, 21.46 57.32, 24.28 57.17, 24.53 58.35, 23.43 58.92, 24.38 59.47, 28.15 59.37, 27.35 57.53, 28.15 56.14, 26.59 55.67, 25.75 54.16, 23.48 53.94, 23.92 52.77, 23.18 52.29, 24.09 50.53, 22.13 48.41, 24.89 47.72, 26.9 48.21, 28.24 46.64, 28.21 45.45, 29.71 45.26, 27.48 42.47, 28.01 41.97, 26.58 41.95, 26.04 40.73, 23.76 40.75, 23.95 39.97, 22.63 40.5, 23.33 39.17, 22.57 38.87, 24.02 38.14, 22.73 37.54, 23.16 36.45, 21.12 37.89, 23.15 38.18, 21.18 38.35, 20 39.71, 20.96 40.85, 22.93 41.36, 22.34 42.31, 22.73 44.57, 19.61 46.17, 18.84 45.84, 19.01 44.87, 15.79 45.18, 17.59 42.94, 15.99 43.52, 14.55 45.3, 13.86 44.84, 13.63 45.77, 12.27 45.45, 12.4 44.22, 14.18 42.51, 18.46 40.22, 16.93 40.46, 16.52 39.75, 17.17 39, 16.06 37.94, 15.69 39.99, 8.77 44.42, 6.12 43.07, 3.26 43.19, 3.25 41.94, 0.71 40.82, -0.33 39.52, 0.2 38.76, -2.11 36.78, -5.63 36.03, -6.86 37.28, -8.74 37.07, -8.79 39.08)), ((-7.85 54.22, -6.18 54.05, -6.32 52.25, -10.12 51.6, -9.6 51.87, -10.36 52.21, -8.78 52.68, -9.92 52.57, -8.93 53.21, -10.09 53.41, -9.58 53.81, -10.09 54.22, -6.96 55.24, -7.85 54.22)), ((12.88 61.35, 12.16 61.72, 12.18 63.6, 14.06 64.1, 13.65 64.58, 14.54 66.13, 16.78 67.9, 21.27 69.27, 24.94 68.59, 26.53 69.92, 29.33 69.47, 28.41 68.9, 29.99 67.67, 29.07 66.89, 30.09 65.79, 29.6 64.97, 30.53 64.08, 29.99 63.74, 31.54 62.92, 29.25 61.29, 23.02 59.82, 21.44 60.6, 21.55 63.2, 25.37 65.01, 24.63 65.86, 22.4 65.86, 20.76 63.87, 17.38 62.46, 17.25 60.7, 18.99 59.83, 16.21 58.64, 16.92 58.49, 15.92 56.17, 12.89 55.41, 12.88 56.62, 11.25 58.37, 12.88 61.35)))"
+        }
+      },
+      {
+        "id": "eobs-coverage",
+        "role": "can-run-on",
+        "dimension": "spatial",
+        "value": {
+          "asWKT": "POLYGON((-25 25,45 25,45 71.5,-25 71.5,-25 25))"
+        }
+      },
+      {
+        "id": "nukleus-domain",
+        "role": "can-run-on",
+        "dimension": "spatial",
+        "value": {
+          "asWKT": "POLYGON((1.6198 44.8502,18.2799 44.8502,18.2799 56.2362,1.6198 56.2362,1.6198 44.8502))"
+        }
+      },
+      {
+        "id": "eobs-reference-period",
+        "role": "derived-from",
+        "dimension": "temporal",
+        "value": {
+          "startDate": "1991",
+          "endDate": "2020"
+        }
+      },
+      {
+        "id": "gwl-2",
+        "role": "can-run-on",
+        "dimension": "temporal",
+        "value": {
+          "scenarioMarker": "gwl-2.0"
+        }
+      },
+      {
+        "id": "gwl-3",
+        "role": "can-run-on",
+        "dimension": "temporal",
+        "value": {
+          "scenarioMarker": "gwl-3.0"
+        }
+      },
+      {
+        "id": "supported-grids",
+        "role": "can-run-on",
+        "dimension": "grid-structure",
+        "value": {
+          "gridTypes": [
+            "regular-latlon",
+            "rotated-pole"
+          ]
+        }
+      }
+    ],
+    "artifacts": [
+      {
+        "id": "precipitation",
+        "artifact": "precipitation input dataset (E-OBS or the NUKLEUS regional climate ensemble, read from the FOCAL STAC catalogue)",
+        "artifactRole": "workflow-input",
+        "artifactRef": "/inputs/precipitation",
+        "acceptanceCriteria": {
+          "variables": [
+            {
+              "sameAsCurrent": true,
+              "units": [
+                "MilliM",
+                "KiloGM-PER-M2-SEC"
+              ]
+            }
+          ],
+          "axes": [
+            "time"
+          ],
+          "gridTypes": [
+            "regular-latlon",
+            "rotated-pole"
+          ],
+          "transferabilityNotes": "Matching the variable name is not the whole requirement: the variable must be the precipitation quantity the workflow needs, and the time axis must support the selected accumulation window. The name depends on the source (`pr` for NUKLEUS, `rr` for E-OBS). The current interface offers no user upload of precipitation; these criteria describe a compatible source if another were connected."
+        }
+      },
+      {
+        "id": "threshold-subdaily",
+        "artifact": "pre-computed 95th/99th percentile thresholds for the 6-hour and 12-hour accumulation windows (DWD station data, Germany)",
+        "artifactRole": "workflow-input",
+        "artifactRef": "/inputs/threshold_subdaily",
+        "acceptanceCriteria": {
+          "variables": [
+            {
+              "units": [
+                "MilliM"
+              ]
+            }
+          ],
+          "transferabilityNotes": "A custom threshold is a positive value in mm for an accumulation window, for either threshold set. It need not follow the percentile method; P99 is the default and P95 is also available."
+        }
+      },
+      {
+        "id": "threshold-daily",
+        "artifact": "pre-computed 95th/99th percentile thresholds for the 1-day and 7-day accumulation windows (E-OBS, Europe)",
+        "artifactRole": "workflow-input",
+        "artifactRef": "/inputs/threshold_daily",
+        "acceptanceCriteria": {
+          "variables": [
+            {
+              "units": [
+                "MilliM"
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "id": "focal-stac-loader",
+        "artifact": "FOCAL STAC data loader, built into the workflow",
+        "artifactRole": "infrastructure"
+      },
+      {
+        "id": "exposure",
+        "artifact": "exposure layers (Local Climate Zones, imperviousness, population)",
+        "artifactRole": "workflow-input",
+        "artifactRef": "/inputs/exposure_layers",
+        "transferabilityNotes": "Contextual overlay, not part of the calculation. The current interface offers no user upload of your own data; that is a current limitation, not a permanent one, and no replacement contract is defined."
+      },
+      {
+        "id": "vulnerability",
+        "artifact": "vulnerability index at NUTS3 level (Risk Data Hub)",
+        "artifactRole": "workflow-input",
+        "artifactRef": "/inputs/vulnerability_index",
+        "transferabilityNotes": "Contextual overlay with the same limitation. The NUTS3 resolution limits how finely the result can be read; it is not a transferability boundary. The layer is available through the FOCAL STAC; the source data is from the Risk Data Hub. A higher-resolution indicator is under development in WP7."
+      }
+    ],
+    "rules": [
+      {
+        "appliesTo": [
+          "threshold-subdaily",
+          "threshold-daily"
+        ],
+        "when": [
+          {
+            "constraint": "threshold-climate-regime",
+            "test": "outside"
+          }
+        ],
+        "actions": [
+          "replace-with-local-equivalent"
+        ],
+        "mandatory": false,
+        "transferabilityNotes": "Skipping this is allowed: the supplied reference thresholds still run, but they are benchmarks from German and European observations, not locally calibrated, so interpretation outside that regime is weaker. A custom value is a workflow parameter and needs no code change."
+      },
+      {
+        "appliesTo": [
+          "precipitation"
+        ],
+        "when": [
+          {
+            "constraint": "eobs-coverage",
+            "test": "outside"
+          },
+          {
+            "constraint": "nukleus-domain",
+            "test": "outside"
+          }
+        ],
+        "actions": [
+          "replace-with-local-equivalent"
+        ],
+        "mandatory": true
+      },
+      {
+        "appliesTo": [
+          "precipitation"
+        ],
+        "when": [
+          {
+            "constraint": "supported-grids",
+            "test": "outside"
+          }
+        ],
+        "actions": [
+          "component-not-executable"
+        ],
+        "affects": [
+          "/steps/accumulation",
+          "/steps/blue_spot_detection",
+          "/steps/exposure_overlay",
+          "/steps/vulnerability_overlay"
+        ],
+        "mandatory": true,
+        "transferabilityNotes": "The calculation cannot proceed on an unsupported grid without regridding or support in the code."
+      },
+      {
+        "appliesTo": [
+          "focal-stac-loader"
+        ],
+        "triggeredBy": "different-dataset",
+        "actions": [
+          "replace-with-local-equivalent"
+        ],
+        "mandatory": true
+      },
+      {
+        "appliesTo": [
+          "exposure",
+          "vulnerability"
+        ],
+        "when": [
+          {
+            "constraint": "eu-input-coverage",
+            "test": "outside"
+          }
+        ],
+        "actions": [
+          "component-not-executable"
+        ],
+        "affects": [
+          "/steps/exposure_overlay",
+          "/steps/vulnerability_overlay"
+        ],
+        "mandatory": false,
+        "transferabilityNotes": "When a contextual layer does not cover the selected area, that overlay cannot be shown with the built-in data; the precipitation calculation still runs."
+      }
+    ],
+    "transferabilityNotes": "Which accumulation windows a precipitation source supports (E-OBS: 1 d and 7 d; hourly NUKLEUS: also 6 h and 12 h) depends on the source. The AOI is a rectangular WGS84 bounding box; other geometries are still open. Climate-state mode (NUKLEUS ssp370-GWL2K and GWL3K experiments, nine GCM-RCM combinations of 30 model years) is bounded by predefined historical and GWL states, while calendar mode is bounded by the dataset's coverage; accumulation windows are processed independently."
+  },
+  "computationType": "deterministic-rule-based",
+  "maturityStatus": "pre-operational",
+  "qualityAnnotation": [
+    {
+      "dimension": "decision-support-only",
+      "note": "The Blue Spot is precipitation-hazard information shown with contextual exposure and vulnerability layers. It supports flood-risk interpretation but is not hydrological flood modelling or a quantitative flood risk, and the layers are not combined into a risk score. Spatial overlap should not by itself be read as where flood risk is highest."
+    },
+    {
+      "dimension": "intended-use-limit",
+      "note": "The reference thresholds are benchmarks derived from specific observational datasets and regions (DWD stations for 6 h and 12 h, E-OBS 1991-2020 for 1 d and 7 d); they are not automatically locally calibrated thresholds for the target area."
+    },
+    {
+      "dimension": "intended-use-limit",
+      "note": "NUKLEUS climate-state results describe a climate state: model years are realizations, not forecasts for calendar years, the GWL year windows are model-specific, and the historical state is a baseline, not present-day conditions."
+    },
+    {
+      "dimension": "intended-use-limit",
+      "note": "Climate-state and uncertainty outputs depend on the number of model years and model combinations; smaller samples still run, but some statistics then have a more limited interpretation."
+    },
+    {
+      "dimension": "spatial-support-mismatch",
+      "note": "Question 7: the vulnerability index is provided at NUTS3 level, 'coarser than the precipitation grid and does not align exactly with the AOI boundary'. The overlay can therefore be read no finer than a NUTS3 region, whatever resolution the blue-spot map itself carries, and NUTS3 units straddling the AOI edge are only partly covered. This holds in the source deployment as much as in any target: it bounds how far a result can be read, not whether the workflow moves."
+    }
+  ]
+}

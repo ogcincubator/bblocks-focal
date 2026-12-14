@@ -2,7 +2,6 @@
   "title": "Validation report for ogc.focal.transferability.rule - FOCAL Transferability Rule",
   "bblockName": "FOCAL Transferability Rule",
   "bblockId": "ogc.focal.transferability.rule",
-  "generated": "2026-11-30T17:02:54.473102+00:00",
   "result": true,
   "items": [
     {
@@ -77,39 +76,39 @@
             {
               "shaclFile": "_sources/transferability/rule/shapes.shacl",
               "focusNodes": {
-                "focal-shape:TerminalActionNotAlongsideReuse": {
-                  "nodes": [
-                    "_:N114774fbcf784da18d57339cc8da495f"
-                  ]
-                },
                 "focal-shape:EnvelopeCondition": {
                   "nodes": [
-                    "_:Ned13be75289b4e5585a5ae4fc3e7b88b"
-                  ]
-                },
-                "focal-shape:TerminalActionNamesWhatItAffects": {
-                  "nodes": [
-                    "_:N114774fbcf784da18d57339cc8da495f"
-                  ]
-                },
-                "focal-shape:TransferabilityRule": {
-                  "nodes": [
-                    "_:N114774fbcf784da18d57339cc8da495f"
-                  ]
-                },
-                "focal-shape:RuleHasACondition": {
-                  "nodes": [
-                    "_:N114774fbcf784da18d57339cc8da495f"
+                    "_:cb1f15ebf2f75a574fx0"
                   ]
                 },
                 "focal-shape:OptionalRuleHasConsequence": {
                   "nodes": [
-                    "_:N114774fbcf784da18d57339cc8da495f"
+                    "_:cb1f15ebf2f75a574fx1"
+                  ]
+                },
+                "focal-shape:RuleHasACondition": {
+                  "nodes": [
+                    "_:cb1f15ebf2f75a574fx1"
+                  ]
+                },
+                "focal-shape:TerminalActionNamesWhatItAffects": {
+                  "nodes": [
+                    "_:cb1f15ebf2f75a574fx1"
+                  ]
+                },
+                "focal-shape:TerminalActionNotAlongsideReuse": {
+                  "nodes": [
+                    "_:cb1f15ebf2f75a574fx1"
+                  ]
+                },
+                "focal-shape:TransferabilityRule": {
+                  "nodes": [
+                    "_:cb1f15ebf2f75a574fx1"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/rule/shapes.shacl:\n - Shape focal-shape:TerminalActionNotAlongsideReuse: _:N114774fbcf784da18d57339cc8da495f\n - Shape focal-shape:EnvelopeCondition: _:Ned13be75289b4e5585a5ae4fc3e7b88b\n - Shape focal-shape:TerminalActionNamesWhatItAffects: _:N114774fbcf784da18d57339cc8da495f\n - Shape focal-shape:TransferabilityRule: _:N114774fbcf784da18d57339cc8da495f\n - Shape focal-shape:RuleHasACondition: _:N114774fbcf784da18d57339cc8da495f\n - Shape focal-shape:OptionalRuleHasConsequence: _:N114774fbcf784da18d57339cc8da495f\n"
+              "message": "Focus nodes for _sources/transferability/rule/shapes.shacl:\n - Shape focal-shape:EnvelopeCondition: _:cb1f15ebf2f75a574fx0\n - Shape focal-shape:OptionalRuleHasConsequence: _:cb1f15ebf2f75a574fx1\n - Shape focal-shape:RuleHasACondition: _:cb1f15ebf2f75a574fx1\n - Shape focal-shape:TerminalActionNamesWhatItAffects: _:cb1f15ebf2f75a574fx1\n - Shape focal-shape:TerminalActionNotAlongsideReuse: _:cb1f15ebf2f75a574fx1\n - Shape focal-shape:TransferabilityRule: _:cb1f15ebf2f75a574fx1\n"
             }
           ]
         }
@@ -187,39 +186,39 @@
             {
               "shaclFile": "_sources/transferability/rule/shapes.shacl",
               "focusNodes": {
-                "focal-shape:TerminalActionNotAlongsideReuse": {
-                  "nodes": [
-                    "_:N4269a1a17ac2430aa0c7020afed7fb4c"
-                  ]
-                },
                 "focal-shape:EnvelopeCondition": {
                   "nodes": [
-                    "_:Naea7e1caa8a545b6967fa480d753e7ff"
-                  ]
-                },
-                "focal-shape:TerminalActionNamesWhatItAffects": {
-                  "nodes": [
-                    "_:N4269a1a17ac2430aa0c7020afed7fb4c"
-                  ]
-                },
-                "focal-shape:TransferabilityRule": {
-                  "nodes": [
-                    "_:N4269a1a17ac2430aa0c7020afed7fb4c"
-                  ]
-                },
-                "focal-shape:RuleHasACondition": {
-                  "nodes": [
-                    "_:N4269a1a17ac2430aa0c7020afed7fb4c"
+                    "_:cb2bee58a54129b962x0"
                   ]
                 },
                 "focal-shape:OptionalRuleHasConsequence": {
                   "nodes": [
-                    "_:N4269a1a17ac2430aa0c7020afed7fb4c"
+                    "_:cb2bee58a54129b962x1"
+                  ]
+                },
+                "focal-shape:RuleHasACondition": {
+                  "nodes": [
+                    "_:cb2bee58a54129b962x1"
+                  ]
+                },
+                "focal-shape:TerminalActionNamesWhatItAffects": {
+                  "nodes": [
+                    "_:cb2bee58a54129b962x1"
+                  ]
+                },
+                "focal-shape:TerminalActionNotAlongsideReuse": {
+                  "nodes": [
+                    "_:cb2bee58a54129b962x1"
+                  ]
+                },
+                "focal-shape:TransferabilityRule": {
+                  "nodes": [
+                    "_:cb2bee58a54129b962x1"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/rule/shapes.shacl:\n - Shape focal-shape:TerminalActionNotAlongsideReuse: _:N4269a1a17ac2430aa0c7020afed7fb4c\n - Shape focal-shape:EnvelopeCondition: _:Naea7e1caa8a545b6967fa480d753e7ff\n - Shape focal-shape:TerminalActionNamesWhatItAffects: _:N4269a1a17ac2430aa0c7020afed7fb4c\n - Shape focal-shape:TransferabilityRule: _:N4269a1a17ac2430aa0c7020afed7fb4c\n - Shape focal-shape:RuleHasACondition: _:N4269a1a17ac2430aa0c7020afed7fb4c\n - Shape focal-shape:OptionalRuleHasConsequence: _:N4269a1a17ac2430aa0c7020afed7fb4c\n"
+              "message": "Focus nodes for _sources/transferability/rule/shapes.shacl:\n - Shape focal-shape:EnvelopeCondition: _:cb2bee58a54129b962x0\n - Shape focal-shape:OptionalRuleHasConsequence: _:cb2bee58a54129b962x1\n - Shape focal-shape:RuleHasACondition: _:cb2bee58a54129b962x1\n - Shape focal-shape:TerminalActionNamesWhatItAffects: _:cb2bee58a54129b962x1\n - Shape focal-shape:TerminalActionNotAlongsideReuse: _:cb2bee58a54129b962x1\n - Shape focal-shape:TransferabilityRule: _:cb2bee58a54129b962x1\n"
             }
           ]
         }
@@ -297,40 +296,40 @@
             {
               "shaclFile": "_sources/transferability/rule/shapes.shacl",
               "focusNodes": {
-                "focal-shape:TerminalActionNotAlongsideReuse": {
-                  "nodes": [
-                    "_:Ncd0143d9c78f45ecbfd3c1a1d3c52093"
-                  ]
-                },
                 "focal-shape:EnvelopeCondition": {
                   "nodes": [
-                    "_:Ndefd22c9cd714b9285f60e7d08e40464",
-                    "_:N2dc3f70d078f4d83aed75906ede4a54a"
-                  ]
-                },
-                "focal-shape:TerminalActionNamesWhatItAffects": {
-                  "nodes": [
-                    "_:Ncd0143d9c78f45ecbfd3c1a1d3c52093"
-                  ]
-                },
-                "focal-shape:TransferabilityRule": {
-                  "nodes": [
-                    "_:Ncd0143d9c78f45ecbfd3c1a1d3c52093"
-                  ]
-                },
-                "focal-shape:RuleHasACondition": {
-                  "nodes": [
-                    "_:Ncd0143d9c78f45ecbfd3c1a1d3c52093"
+                    "_:cbf3a600ec5c926ed0x0",
+                    "_:cbf3a600ec5c926ed0x1"
                   ]
                 },
                 "focal-shape:OptionalRuleHasConsequence": {
                   "nodes": [
-                    "_:Ncd0143d9c78f45ecbfd3c1a1d3c52093"
+                    "_:cbf3a600ec5c926ed0x2"
+                  ]
+                },
+                "focal-shape:RuleHasACondition": {
+                  "nodes": [
+                    "_:cbf3a600ec5c926ed0x2"
+                  ]
+                },
+                "focal-shape:TerminalActionNamesWhatItAffects": {
+                  "nodes": [
+                    "_:cbf3a600ec5c926ed0x2"
+                  ]
+                },
+                "focal-shape:TerminalActionNotAlongsideReuse": {
+                  "nodes": [
+                    "_:cbf3a600ec5c926ed0x2"
+                  ]
+                },
+                "focal-shape:TransferabilityRule": {
+                  "nodes": [
+                    "_:cbf3a600ec5c926ed0x2"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/rule/shapes.shacl:\n - Shape focal-shape:TerminalActionNotAlongsideReuse: _:Ncd0143d9c78f45ecbfd3c1a1d3c52093\n - Shape focal-shape:EnvelopeCondition: _:Ndefd22c9cd714b9285f60e7d08e40464,_:N2dc3f70d078f4d83aed75906ede4a54a\n - Shape focal-shape:TerminalActionNamesWhatItAffects: _:Ncd0143d9c78f45ecbfd3c1a1d3c52093\n - Shape focal-shape:TransferabilityRule: _:Ncd0143d9c78f45ecbfd3c1a1d3c52093\n - Shape focal-shape:RuleHasACondition: _:Ncd0143d9c78f45ecbfd3c1a1d3c52093\n - Shape focal-shape:OptionalRuleHasConsequence: _:Ncd0143d9c78f45ecbfd3c1a1d3c52093\n"
+              "message": "Focus nodes for _sources/transferability/rule/shapes.shacl:\n - Shape focal-shape:EnvelopeCondition: _:cbf3a600ec5c926ed0x0,_:cbf3a600ec5c926ed0x1\n - Shape focal-shape:OptionalRuleHasConsequence: _:cbf3a600ec5c926ed0x2\n - Shape focal-shape:RuleHasACondition: _:cbf3a600ec5c926ed0x2\n - Shape focal-shape:TerminalActionNamesWhatItAffects: _:cbf3a600ec5c926ed0x2\n - Shape focal-shape:TerminalActionNotAlongsideReuse: _:cbf3a600ec5c926ed0x2\n - Shape focal-shape:TransferabilityRule: _:cbf3a600ec5c926ed0x2\n"
             }
           ]
         }
@@ -408,37 +407,37 @@
             {
               "shaclFile": "_sources/transferability/rule/shapes.shacl",
               "focusNodes": {
-                "focal-shape:TerminalActionNotAlongsideReuse": {
-                  "nodes": [
-                    "_:N6a23226c327c414d9829ff5086b74c64"
-                  ]
-                },
                 "focal-shape:EnvelopeCondition": {
                   "nodes": [
-                    "_:N0b421402f5524a97ac4793173ecd5422"
-                  ]
-                },
-                "focal-shape:TerminalActionNamesWhatItAffects": {
-                  "nodes": [
-                    "_:N6a23226c327c414d9829ff5086b74c64"
-                  ]
-                },
-                "focal-shape:TransferabilityRule": {
-                  "nodes": [
-                    "_:N6a23226c327c414d9829ff5086b74c64"
-                  ]
-                },
-                "focal-shape:RuleHasACondition": {
-                  "nodes": [
-                    "_:N6a23226c327c414d9829ff5086b74c64"
+                    "_:cb4e39ed1e731bd269x0"
                   ]
                 },
                 "focal-shape:OptionalRuleHasConsequence": {
                   "nodes": []
+                },
+                "focal-shape:RuleHasACondition": {
+                  "nodes": [
+                    "_:cb4e39ed1e731bd269x1"
+                  ]
+                },
+                "focal-shape:TerminalActionNamesWhatItAffects": {
+                  "nodes": [
+                    "_:cb4e39ed1e731bd269x1"
+                  ]
+                },
+                "focal-shape:TerminalActionNotAlongsideReuse": {
+                  "nodes": [
+                    "_:cb4e39ed1e731bd269x1"
+                  ]
+                },
+                "focal-shape:TransferabilityRule": {
+                  "nodes": [
+                    "_:cb4e39ed1e731bd269x1"
+                  ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/rule/shapes.shacl:\n - Shape focal-shape:TerminalActionNotAlongsideReuse: _:N6a23226c327c414d9829ff5086b74c64\n - Shape focal-shape:EnvelopeCondition: _:N0b421402f5524a97ac4793173ecd5422\n - Shape focal-shape:TerminalActionNamesWhatItAffects: _:N6a23226c327c414d9829ff5086b74c64\n - Shape focal-shape:TransferabilityRule: _:N6a23226c327c414d9829ff5086b74c64\n - Shape focal-shape:RuleHasACondition: _:N6a23226c327c414d9829ff5086b74c64\n - Shape focal-shape:OptionalRuleHasConsequence: *none*\n"
+              "message": "Focus nodes for _sources/transferability/rule/shapes.shacl:\n - Shape focal-shape:EnvelopeCondition: _:cb4e39ed1e731bd269x0\n - Shape focal-shape:OptionalRuleHasConsequence: *none*\n - Shape focal-shape:RuleHasACondition: _:cb4e39ed1e731bd269x1\n - Shape focal-shape:TerminalActionNamesWhatItAffects: _:cb4e39ed1e731bd269x1\n - Shape focal-shape:TerminalActionNotAlongsideReuse: _:cb4e39ed1e731bd269x1\n - Shape focal-shape:TransferabilityRule: _:cb4e39ed1e731bd269x1\n"
             }
           ]
         }
@@ -516,39 +515,39 @@
             {
               "shaclFile": "_sources/transferability/rule/shapes.shacl",
               "focusNodes": {
-                "focal-shape:TerminalActionNotAlongsideReuse": {
-                  "nodes": [
-                    "_:N9c9bc6b330764deaade466e2139ec9dd"
-                  ]
-                },
                 "focal-shape:EnvelopeCondition": {
                   "nodes": [
-                    "_:N7797df4a53f54ca499dd21c739a49852"
-                  ]
-                },
-                "focal-shape:TerminalActionNamesWhatItAffects": {
-                  "nodes": [
-                    "_:N9c9bc6b330764deaade466e2139ec9dd"
-                  ]
-                },
-                "focal-shape:TransferabilityRule": {
-                  "nodes": [
-                    "_:N9c9bc6b330764deaade466e2139ec9dd"
-                  ]
-                },
-                "focal-shape:RuleHasACondition": {
-                  "nodes": [
-                    "_:N9c9bc6b330764deaade466e2139ec9dd"
+                    "_:cbf4a5ada461baeef8x0"
                   ]
                 },
                 "focal-shape:OptionalRuleHasConsequence": {
                   "nodes": [
-                    "_:N9c9bc6b330764deaade466e2139ec9dd"
+                    "_:cbf4a5ada461baeef8x1"
+                  ]
+                },
+                "focal-shape:RuleHasACondition": {
+                  "nodes": [
+                    "_:cbf4a5ada461baeef8x1"
+                  ]
+                },
+                "focal-shape:TerminalActionNamesWhatItAffects": {
+                  "nodes": [
+                    "_:cbf4a5ada461baeef8x1"
+                  ]
+                },
+                "focal-shape:TerminalActionNotAlongsideReuse": {
+                  "nodes": [
+                    "_:cbf4a5ada461baeef8x1"
+                  ]
+                },
+                "focal-shape:TransferabilityRule": {
+                  "nodes": [
+                    "_:cbf4a5ada461baeef8x1"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/rule/shapes.shacl:\n - Shape focal-shape:TerminalActionNotAlongsideReuse: _:N9c9bc6b330764deaade466e2139ec9dd\n - Shape focal-shape:EnvelopeCondition: _:N7797df4a53f54ca499dd21c739a49852\n - Shape focal-shape:TerminalActionNamesWhatItAffects: _:N9c9bc6b330764deaade466e2139ec9dd\n - Shape focal-shape:TransferabilityRule: _:N9c9bc6b330764deaade466e2139ec9dd\n - Shape focal-shape:RuleHasACondition: _:N9c9bc6b330764deaade466e2139ec9dd\n - Shape focal-shape:OptionalRuleHasConsequence: _:N9c9bc6b330764deaade466e2139ec9dd\n"
+              "message": "Focus nodes for _sources/transferability/rule/shapes.shacl:\n - Shape focal-shape:EnvelopeCondition: _:cbf4a5ada461baeef8x0\n - Shape focal-shape:OptionalRuleHasConsequence: _:cbf4a5ada461baeef8x1\n - Shape focal-shape:RuleHasACondition: _:cbf4a5ada461baeef8x1\n - Shape focal-shape:TerminalActionNamesWhatItAffects: _:cbf4a5ada461baeef8x1\n - Shape focal-shape:TerminalActionNotAlongsideReuse: _:cbf4a5ada461baeef8x1\n - Shape focal-shape:TransferabilityRule: _:cbf4a5ada461baeef8x1\n"
             }
           ]
         }
@@ -626,37 +625,37 @@
             {
               "shaclFile": "_sources/transferability/rule/shapes.shacl",
               "focusNodes": {
-                "focal-shape:TerminalActionNotAlongsideReuse": {
-                  "nodes": [
-                    "_:Nd840a4c83cff4a2186a99f635c7d41cb"
-                  ]
-                },
                 "focal-shape:EnvelopeCondition": {
                   "nodes": []
                 },
-                "focal-shape:TerminalActionNamesWhatItAffects": {
+                "focal-shape:OptionalRuleHasConsequence": {
                   "nodes": [
-                    "_:Nd840a4c83cff4a2186a99f635c7d41cb"
-                  ]
-                },
-                "focal-shape:TransferabilityRule": {
-                  "nodes": [
-                    "_:Nd840a4c83cff4a2186a99f635c7d41cb"
+                    "_:cb1cf66b8f7543426cx0"
                   ]
                 },
                 "focal-shape:RuleHasACondition": {
                   "nodes": [
-                    "_:Nd840a4c83cff4a2186a99f635c7d41cb"
+                    "_:cb1cf66b8f7543426cx0"
                   ]
                 },
-                "focal-shape:OptionalRuleHasConsequence": {
+                "focal-shape:TerminalActionNamesWhatItAffects": {
                   "nodes": [
-                    "_:Nd840a4c83cff4a2186a99f635c7d41cb"
+                    "_:cb1cf66b8f7543426cx0"
+                  ]
+                },
+                "focal-shape:TerminalActionNotAlongsideReuse": {
+                  "nodes": [
+                    "_:cb1cf66b8f7543426cx0"
+                  ]
+                },
+                "focal-shape:TransferabilityRule": {
+                  "nodes": [
+                    "_:cb1cf66b8f7543426cx0"
                   ]
                 }
               },
               "isError": false,
-              "message": "Focus nodes for _sources/transferability/rule/shapes.shacl:\n - Shape focal-shape:TerminalActionNotAlongsideReuse: _:Nd840a4c83cff4a2186a99f635c7d41cb\n - Shape focal-shape:EnvelopeCondition: *none*\n - Shape focal-shape:TerminalActionNamesWhatItAffects: _:Nd840a4c83cff4a2186a99f635c7d41cb\n - Shape focal-shape:TransferabilityRule: _:Nd840a4c83cff4a2186a99f635c7d41cb\n - Shape focal-shape:RuleHasACondition: _:Nd840a4c83cff4a2186a99f635c7d41cb\n - Shape focal-shape:OptionalRuleHasConsequence: _:Nd840a4c83cff4a2186a99f635c7d41cb\n"
+              "message": "Focus nodes for _sources/transferability/rule/shapes.shacl:\n - Shape focal-shape:EnvelopeCondition: *none*\n - Shape focal-shape:OptionalRuleHasConsequence: _:cb1cf66b8f7543426cx0\n - Shape focal-shape:RuleHasACondition: _:cb1cf66b8f7543426cx0\n - Shape focal-shape:TerminalActionNamesWhatItAffects: _:cb1cf66b8f7543426cx0\n - Shape focal-shape:TerminalActionNotAlongsideReuse: _:cb1cf66b8f7543426cx0\n - Shape focal-shape:TransferabilityRule: _:cb1cf66b8f7543426cx0\n"
             }
           ]
         }

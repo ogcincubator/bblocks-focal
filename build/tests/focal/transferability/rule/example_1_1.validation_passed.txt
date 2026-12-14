@@ -1,5 +1,4 @@
 Validation report for ogc.focal.transferability.rule - FOCAL Transferability Rule
-Generated 2026-11-30T17:02:54.270385+00:00
 === Files ===
 Using example_1_1.json from examples
 JSON-LD context is present - uplifting
@@ -16,12 +15,12 @@ Using SHACL closure graph sources (declared closures, ontologies and RDF data re
  - /github/workspace/_sources/transferability/vocab/ontology.ttl
 Validation result for _sources/transferability/rule/shapes.shacl: no results
 Focus nodes for _sources/transferability/rule/shapes.shacl:
- - Shape focal-shape:TerminalActionNotAlongsideReuse: _:N114774fbcf784da18d57339cc8da495f
- - Shape focal-shape:EnvelopeCondition: _:Ned13be75289b4e5585a5ae4fc3e7b88b
- - Shape focal-shape:TerminalActionNamesWhatItAffects: _:N114774fbcf784da18d57339cc8da495f
- - Shape focal-shape:TransferabilityRule: _:N114774fbcf784da18d57339cc8da495f
- - Shape focal-shape:RuleHasACondition: _:N114774fbcf784da18d57339cc8da495f
- - Shape focal-shape:OptionalRuleHasConsequence: _:N114774fbcf784da18d57339cc8da495f
+ - Shape focal-shape:EnvelopeCondition: _:cb1f15ebf2f75a574fx0
+ - Shape focal-shape:OptionalRuleHasConsequence: _:cb1f15ebf2f75a574fx1
+ - Shape focal-shape:RuleHasACondition: _:cb1f15ebf2f75a574fx1
+ - Shape focal-shape:TerminalActionNamesWhatItAffects: _:cb1f15ebf2f75a574fx1
+ - Shape focal-shape:TerminalActionNotAlongsideReuse: _:cb1f15ebf2f75a574fx1
+ - Shape focal-shape:TransferabilityRule: _:cb1f15ebf2f75a574fx1
 
 === End SHACL ===
 
